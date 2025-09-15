@@ -8,4 +8,5 @@
 
 # Developers
 
-[Documentation](https://github.com/sejerpz/alabs-mod-custom-images/wiki/Developer-Documentation)
+[Documentation](https://github.com/sejerpz/alabs-mod-custom-images/wiki/Build-a-custom-image)
+[MOD Software stack](https://github.com/sejerpz/alabs-mod-custom-images/wiki/MOD-Software-stack)

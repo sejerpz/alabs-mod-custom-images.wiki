@@ -1,6 +1,6 @@
 # Documentation
 
-[Welcome](https://github.com/sejerpz/alabs-mod-custom-images/wiki)
+[Home](https://github.com/sejerpz/alabs-mod-custom-images/wiki)
 
 [Performance view](https://github.com/sejerpz/alabs-mod-custom-images/wiki/Performance-view)
 

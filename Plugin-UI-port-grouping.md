@@ -10,7 +10,7 @@ Now **MOD-UI** supports **port group information**, which allows for a more orga
 
 ### With Port Group Annotations
 
-![Tap Eq withou groups](/sejerpz/alabs-mod-custom-images/wiki/images/lv2-port-group/tapeq-before.jpg)
+![Tap Eq withou groups](/sejerpz/alabs-mod-custom-images/wiki/images/lv2-port-group/tapeq-after.jpg)
 
 ## Notes
 To support this feature, plugin **description files need to be patched**. Some work is currently underway in this regard, but for now, there are only a limited number of plugins that support this extension.

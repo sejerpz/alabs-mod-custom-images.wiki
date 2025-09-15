@@ -11,6 +11,3 @@ T.B.D.
 
 T.B.D.
 
-# MOD Software stack
-
-T.B.D.

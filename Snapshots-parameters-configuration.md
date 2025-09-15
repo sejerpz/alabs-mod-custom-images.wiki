@@ -1,23 +1,21 @@
-## Overview
+# Overview
 
-This page describes the implementation for improved snapshot parameter configuration on the MOD Dwarf.  
+This document describes the implementation of **enhanced snapshot parameter configuration** on the MOD Dwarf.  
+The main objective is to provide users with finer control over which parameters are stored in snapshots, increasing flexibility and practicality in real-world scenarios, while maintaining a clean and intuitive UI.
 
-The goal is to provide more control over which parameters are included in snapshots, making the feature more flexible and practical in real-world use.
+## Standard Behavior
 
-In the standard Dwarf, snapshots typically store the state of **all** plugin parameters, instead with this implementation it becomes possible to:
+In the standard MOD Dwarf:
 
-- Select which parameters should be included in a snapshot.  
-- Exclude parameters or entire plugins that should remain unchanged across different snapshots.  
-- Improve usability during **live performance** or **soundcheck** by giving fine-grained control.  
+- Snapshots capture the state of **all plugin parameters** by default.
 
-## User Interface
+## Enhanced Implementation
 
-A new interface has been added to allow configuration of parameters at snapshot level.  
+With the improved configuration:
 
-![Snapshot Parameters UI](images/snapshot-ui-placeholder.png)
-
-- Each plugin parameter can be toggled **on/off** for snapshot inclusion.  
-- Excluded parameters will not change when switching between snapshots.  
+- Users can **select specific parameters** to include in a snapshot.  
+- Users can **exclude parameters or entire plugins** that should remain unchanged across different snapshots.  
+- Usability is improved during **live performance** or **soundcheck** by offering precise, fine-grained control over snapshot contents.
 
 Example Use Cases:
 
@@ -26,6 +24,13 @@ Example Use Cases:
 
 2. **Performance flexibility**  
    - Parameters such as modulation depth or filter cutoff can be snapshot-specific, while global controls like master EQ remain stable.  
+
+# User Interface
+
+A new interface has been added to allow configuration of parameters at snapshot level.  
+
+- Each plugin parameter can be toggled **on/off** for snapshot inclusion.  
+- Excluded parameters will not change when switching between snapshots.  
 
 ## Constructor
 
@@ -60,9 +65,3 @@ After changing any bindings you need to save the pedalboard
 In the performance view you will see, but you can’t edit, all the parameters bindings:
 
 <img width="1058" height="902" alt="Performance view - Snapshot" src="https://github.com/user-attachments/assets/133caf76-8bbe-45f8-9427-1e9f4de37902" />
-
-## Final considerations
-
-It wasn’t easy to come with this UI, because there is the risk to over-clutter the entire experience, from my point of view this is the best compromise I can think of.
-
-Comments are welcome as always.

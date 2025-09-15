@@ -48,7 +48,7 @@ This is the icon meaning:
 
 * NO ICON: all plugin parameters will included and be saved / restored from the snapshot
 * ![Shapshot icon red](/sejerpz/alabs-mod-custom-images/wiki/images/snapshot-config/icon-snapshot-red.png): some parameters are excluded
-* ![Shapshot icon gray](/sejerpz/alabs-mod-custom-images/wiki/images/snapshot-config/icon-snapshot-gray.png): the entire plugin will is excluded
+* ![Shapshot icon gray](/sejerpz/alabs-mod-custom-images/wiki/images/snapshot-config/icon-shapshot-gray.png): the entire plugin will is excluded
 
 ## Configuring Snapshot bindings on the settings view
 

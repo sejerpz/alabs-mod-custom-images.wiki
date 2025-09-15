@@ -6,6 +6,8 @@
 
 [Snapshot parameters config](https://github.com/sejerpz/alabs-mod-custom-images/wiki/Snapshots-parameters-configuration)
 
+[Port groups](https://github.com/sejerpz/alabs-mod-custom-images/wiki/Plugin-UI-port-grouping)
+
 # Developers
 
 [Build a custom image](https://github.com/sejerpz/alabs-mod-custom-images/wiki/Build-a-custom-image)

@@ -11,7 +11,9 @@ This feature was implemented with the following objectives:
 # How it looks?
 
 Mobile:
+![alt](/images/performance-view/mobile.png)
 
+aaa
 <img width="853" height="399" alt="Performance view mobile" src="https://github.com/user-attachments/assets/e725aaeb-5836-4ca1-acf4-8f7917488396" />
 
 Desktop:

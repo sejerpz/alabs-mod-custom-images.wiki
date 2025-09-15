@@ -4,11 +4,10 @@ This page describes the implementation for improved snapshot parameter configura
 
 The goal is to provide more control over which parameters are included in snapshots, making the feature more flexible and practical in real-world use.
 
-In the standard Dwarf, snapshots typically store the state of **all** plugin parameters.
-With this it becomes possible to:
+In the standard Dwarf, snapshots typically store the state of **all** plugin parameters, instead with this implementation it becomes possible to:
 
 - Select which parameters should be included in a snapshot.  
-- Exclude parameters that should remain unchanged across different snapshots.  
+- Exclude parameters or entire plugins that should remain unchanged across different snapshots.  
 - Improve usability during **live performance** or **soundcheck** by giving fine-grained control.  
 
 ## User Interface
@@ -20,7 +19,7 @@ A new interface has been added to allow configuration of parameters at snapshot 
 - Each plugin parameter can be toggled **on/off** for snapshot inclusion.  
 - Excluded parameters will not change when switching between snapshots.  
 
-## Example Use Cases
+Example Use Cases:
 
 1. **Soundcheck adjustments**  
    - You can leave volume controls outside of snapshots, so changing snapshots won’t affect the gain you’ve set during rehearsal.  
@@ -34,15 +33,17 @@ At first glance the contructor is clean as always
 
 ![Constructor](https://github.com/user-attachments/assets/1d8ea176-46e1-4850-ad21-d9b6760853b8)
 
-But when you hover a plugin you may see an icon that reflect the status of the plugin:
+But when you hover a plugin you may see an icon that reflect the snapshot configuration of the plugin:
+
+![Constructor (hover)](https://github.com/user-attachments/assets/dd9afccb-6dc9-4948-9be7-b6fb8a36fdf1)
 
 This is useful when you change a parameter from the “stompbox” ui, because you will see that not all the plugin parameters will be included in the snapshot and if you don’t remember which parameter, you can check it on the settings page (the usual gear icon).
 
 This is the icon meaning:
 
-    * NO ICON: all good, all parameters will be saved
-    * <img width="28" height="29" alt="Shapshot icon red" src="https://github.com/user-attachments/assets/0e59a367-bdcd-4255-bc09-1e23f04ed773" />: some parameters are excluded
-    * <img width="28" height="27" alt="Shapshot icon gray" src="https://github.com/user-attachments/assets/b1a32046-fdc4-4e2d-9f77-ba3e3d8c6e8e" />: the entire plugin will is excluded
+* NO ICON: all plugin parameters will included and be saved / restored from the snapshot
+* <img width="28" height="29" alt="Shapshot icon red" src="https://github.com/user-attachments/assets/0e59a367-bdcd-4255-bc09-1e23f04ed773" />: some parameters are excluded
+* <img width="28" height="27" alt="Shapshot icon gray" src="https://github.com/user-attachments/assets/b1a32046-fdc4-4e2d-9f77-ba3e3d8c6e8e" />: the entire plugin will is excluded
 
 ## Configuring Snapshot bindings on the settings view
 

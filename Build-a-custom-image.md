@@ -31,7 +31,7 @@ T.B.D.
 
 From the MOD site download the Open Image our custom image will be based on:
 
-![MOD Open Images](https://wiki.mod.audio/wiki/Open_Images)
+[MOD Open Images](https://wiki.mod.audio/wiki/Open_Images)
 
 ### The create-image script
 

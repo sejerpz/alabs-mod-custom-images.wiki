@@ -21,7 +21,7 @@ Update all the submodules:
 
 `make moddwarf`
 
-### Mod-UI tools C++ library
+### Mod UI tools C++ library
 
 T.B.D.
 

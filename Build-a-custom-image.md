@@ -1,9 +1,9 @@
 # How-to create a custom image
-## Setup mod plugin builder
+## 1. Setup mod plugin builder
 
 T.B.D
 
-## Setup mod-custom-image builder
+## 2. Setup mod-custom-image builder
 
 Clone this repos:
 
@@ -13,7 +13,7 @@ Update all the submodules:
 
 `git submodule update --init --recursive`
 
-## Compile
+## 3. Compile
 
 ### MOD Dwarf controller firmware
 
@@ -25,7 +25,7 @@ Update all the submodules:
 
 T.B.D.
 
-## Build a custom image
+## 4. Build a custom image
 
 ### Download the base image
 

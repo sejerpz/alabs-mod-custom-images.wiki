@@ -25,7 +25,17 @@ Update all the submodules:
 
 T.B.D.
 
-## The create-image script
+## Build a custom image
 
-T.B.D.
+### Download the base image
+
+From the MOD site download the Open Image our custom image will be based on:
+
+![MOD Open Images](https://wiki.mod.audio/wiki/Open_Images)
+
+### The create-image script
+
+
+
+
 

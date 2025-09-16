@@ -3,7 +3,25 @@
 
 T.B.D
 
-## Compile a c library for mod
+## Setup mod-custom-image builder
+
+Clone this repos:
+
+`git clone git@github.com:sejerpz/alabs-mod-custom-images.git`
+
+Update all the submodules:
+
+`git submodule update --init --recursive`
+
+## Compile
+
+### MOD Dwarf controller firmware
+
+`cd mod-dwarf-controller`
+
+`make moddwarf`
+
+### Mod-UI tools C++ library
 
 T.B.D.
 

@@ -33,5 +33,6 @@ When selecting a plugin an edit page will be displayed:
 Use:
 
 **Plugin**: to go back to plugin list
+
 **<** and **>**: to navigate the parameters pages
  

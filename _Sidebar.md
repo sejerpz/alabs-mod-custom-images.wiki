@@ -8,6 +8,8 @@
 
 [Port groups](https://github.com/sejerpz/alabs-mod-custom-images/wiki/Plugin-UI-port-grouping)
 
+[On device edit](https://github.com/sejerpz/alabs-mod-custom-images/wiki/On-device-pedalboard-edit)
+
 # Developers
 
 [Build a custom image](https://github.com/sejerpz/alabs-mod-custom-images/wiki/Build-a-custom-image)

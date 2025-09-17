@@ -6,8 +6,6 @@ To access press the **Menu Button** on the Dwarf:
 
 <img src="/sejerpz/alabs-mod-custom-images/wiki/images/hmi/builder-enter.png" width="600">
 
-Use:
-
 **Edit**: to enter in the configuration mode and go to the plugin list
 
 ## Plugin List
@@ -15,8 +13,6 @@ Use:
 After entering the edit mode you will present with a list of available plugins:
 
 <img src="/sejerpz/alabs-mod-custom-images/wiki/images/hmi/builder-select-plugin.png" width="600">
-
-Use:
 
 **Encoder 1**: to highligh a plugin
 
@@ -29,8 +25,6 @@ Use:
 When selecting a plugin an edit page will be displayed:
 
 <img src="/sejerpz/alabs-mod-custom-images/wiki/images/hmi/builder-edit.png" width="600">
-
-Use:
 
 **Plugin**: to go back to plugin list
 

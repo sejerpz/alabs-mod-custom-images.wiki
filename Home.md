@@ -7,6 +7,7 @@ The goal of this project is to extend the standard firmware with additional feat
 
 These custom images introduce several enhancements, including for example:
 
+- Port groups support in mod-ui settings
 - A new **performance view**
 - More flexible **snapshot parameter control**  
 - **On-device editing** of pedalboard parameters  

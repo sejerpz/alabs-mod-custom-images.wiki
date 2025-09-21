@@ -10,6 +10,8 @@
 
 [On device edit](https://github.com/sejerpz/alabs-mod-custom-images/wiki/On-device-pedalboard-edit)
 
+[Developer mode](https://github.com/sejerpz/alabs-mod-custom-images/wiki/Developer-mode-features)
+
 # Developers
 
 [Build a custom image](https://github.com/sejerpz/alabs-mod-custom-images/wiki/Build-a-custom-image)

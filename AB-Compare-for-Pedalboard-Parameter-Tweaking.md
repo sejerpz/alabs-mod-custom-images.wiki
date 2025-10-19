@@ -14,7 +14,8 @@ This section contains three buttons:
 
 At first, all controls are **disabled** except for the **Take** button (represented by a “photo” icon).
 
-When you click the **Take** button, all plugin parameters are stored in both the **A** and **B** slots — essentially creating two in-memory snapshots.  
+When you click the **Take** button, all plugin parameters are stored in both the **A** and **B** slots — essentially creating two in-memory snapshots.
+
 After this initial capture, A and B are identical, and the Dwarf automatically switches to the **B** slot.
 
 ![Initial capture](/sejerpz/alabs-mod-custom-images/wiki/images/ab-compare/ab-compare-a.jpg)
@@ -24,6 +25,7 @@ You can now start tweaking the knobs while switching to the **A** slot to compar
 ![Switching](/sejerpz/alabs-mod-custom-images/wiki/images/ab-compare/ab-compare-b.jpg)
 
 You can move back and forth, editing each slot independently and switching quickly between them to hear the differences.  
+
 Each time you switch slots, the current state is automatically saved to the corresponding A or B slot.
 
 Once you’re satisfied, you can save the current state to the pedalboard or as a snapshot, just like usual.

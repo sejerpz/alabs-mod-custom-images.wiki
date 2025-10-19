@@ -10,18 +10,18 @@ This section contains three buttons:
 - **Take** – Capture the current state and store it in both the A and B slots  
 - **B** – Switch to the B parameter slot  
 
-![immagine|690x368](upload://vivg6rAK4s8KAAHCDbHKjLFxjHZ.jpeg)
+![AB Compare section](/sejerpz/alabs-mod-custom-images/wiki/images/ab-compare/ab-compare.jpg)
 
 At first, all controls are **disabled** except for the **Take** button (represented by a “photo” icon).
 
 When you click the **Take** button, all plugin parameters are stored in both the **A** and **B** slots — essentially creating two in-memory snapshots.  
 After this initial capture, A and B are identical, and the Dwarf automatically switches to the **B** slot.
 
-![immagine|690x365](upload://ca7rBfOsez4Xh5Ya1FtH7tnCYYQ.jpeg)
+![AB Compare section](/sejerpz/alabs-mod-custom-images/wiki/images/ab-compare/ab-compare-a.jpg)
 
 You can now start tweaking the knobs while switching to the **A** slot to compare and listen to the differences.
 
-![immagine|690x363](upload://nrwSb5dSwLtLmY9rnKS8IjVgoYm.jpeg)
+![AB Compare section](/sejerpz/alabs-mod-custom-images/wiki/images/ab-compare/ab-compare-b.jpg)
 
 You can move back and forth, editing each slot independently and switching quickly between them to hear the differences.  
 Each time you switch slots, the current state is automatically saved to the corresponding A or B slot.

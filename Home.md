@@ -12,6 +12,7 @@ These custom images introduce several enhancements, including for example:
 - More flexible **snapshot parameter control**  
 - **On-device editing** of pedalboard parameters 
 - AB Compare 
+- Pedalboard global bindings overview 
 
 
 

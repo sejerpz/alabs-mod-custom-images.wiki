@@ -16,6 +16,8 @@
 
 [Developer mode](https://github.com/sejerpz/alabs-mod-custom-images/wiki/Developer-mode-features)
 
+[System Settings](https://github.com/sejerpz/alabs-mod-custom-images/wiki/System-Settings)
+
 # Developers
 
 [Build a custom image](https://github.com/sejerpz/alabs-mod-custom-images/wiki/Build-a-custom-image)

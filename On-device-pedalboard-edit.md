@@ -14,7 +14,7 @@ After entering the edit mode you will present with a list of available plugins:
 
 <img src="/sejerpz/alabs-mod-custom-images/wiki/images/hmi/builder-select-plugin.png" width="600">
 
-**Encoder 1**: to highligh a plugin
+**Encoder 1**: to highlight a plugin
 
 **Select**: to select a plugin
 

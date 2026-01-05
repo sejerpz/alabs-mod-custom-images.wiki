@@ -6,7 +6,7 @@ Starless image contains some new settings to be tweaked in the system settings m
 
 With this new settings you can change the Audio Frame Size on the fly without using the web UI interface.
 
-Just navigate to Settings > System behavior and you'll find the new item available:
+Just navigate to Settings > System behavior and you'll find the new item **audio frame size** available:
 
 <img src="/sejerpz/alabs-mod-custom-images/wiki/images/hmi/sys-audio-frame-size.png" width="600">
 

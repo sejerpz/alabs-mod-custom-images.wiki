@@ -20,6 +20,8 @@
 
 [System Settings](https://github.com/sejerpz/alabs-mod-custom-images/wiki/System-Settings)
 
+[CRASH Screen](https://github.com/sejerpz/alabs-mod-custom-images/wiki/Dwarf-controller-crash-screen)
+
 # Developers
 
 [Build a custom image](https://github.com/sejerpz/alabs-mod-custom-images/wiki/Build-a-custom-image)

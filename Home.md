@@ -13,6 +13,7 @@ These custom images introduce several enhancements, including for example:
 - **On-device editing** of pedalboard parameters 
 - AB Compare 
 - Pedalboard global bindings overview 
+- Presets assignment selection
 
 
 

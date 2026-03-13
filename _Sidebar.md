@@ -14,6 +14,8 @@
 
 [Bindings overview](https://github.com/sejerpz/alabs-mod-custom-images/wiki/Bindings-overview)
 
+[Presets binding assign](https://github.com/sejerpz/alabs-mod-custom-images/wiki/Presets-bindings-selection)
+
 [Developer mode](https://github.com/sejerpz/alabs-mod-custom-images/wiki/Developer-mode-features)
 
 [System Settings](https://github.com/sejerpz/alabs-mod-custom-images/wiki/System-Settings)

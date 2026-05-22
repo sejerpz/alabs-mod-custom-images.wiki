@@ -14,6 +14,7 @@ These custom images introduce several enhancements, including for example:
 - AB Compare 
 - Pedalboard global bindings overview 
 - Presets assignment selection
+- Per effect audio monitor levels
 
 
 

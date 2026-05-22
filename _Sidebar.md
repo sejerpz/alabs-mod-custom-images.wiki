@@ -12,6 +12,8 @@
 
 [AB Compare](https://github.com/sejerpz/alabs-mod-custom-images/wiki/AB-Compare-for-Pedalboard-Parameter-Tweaking)
 
+[Per effect output level monitor](https://github.com/sejerpz/alabs-mod-custom-images/wiki/Per-Effect-Ouput-Level-Monitor)
+
 [Bindings overview](https://github.com/sejerpz/alabs-mod-custom-images/wiki/Bindings-overview)
 
 [Presets binding assign](https://github.com/sejerpz/alabs-mod-custom-images/wiki/Presets-bindings-selection)

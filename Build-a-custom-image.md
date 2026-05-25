@@ -9,10 +9,8 @@ See the respective repositories for setup instructions:
 - [mod-dwarf-controller](https://github.com/sejerpz/mod-dwarf-controller)
 - [mod-plugin-builder](https://github.com/sejerpz/mod-plugin-builder)
 
-Note.
-
-mod-dwarf-controller is compatible with newlib and not picolibc of the armm gcc compiler 
----
+Note:
+mod-dwarf-controller is compatible with newlib and not picolibc of the arm gcc compiler 
 
 ## 2. Setup `mod-custom-image`
 

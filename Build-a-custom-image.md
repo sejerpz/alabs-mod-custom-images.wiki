@@ -1,54 +1,73 @@
-# How-to create a custom image
-## 1. Setup mod plugin builder
+# How to Create a Custom Image
 
-T.B.D
+## 1. Prerequisites
 
-## 2. Setup mod-custom-image builder
+You need both `mod-plugin-builder` and `mod-dwarf-controller` prerequisites installed and configured
 
-Clone this repos:
+See the respective repositories for setup instructions:
 
-`git clone git@github.com:sejerpz/alabs-mod-custom-images.git`
+- [mod-dwarf-controller](https://github.com/sejerpz/mod-dwarf-controller)
+- [mod-plugin-builder](https://github.com/sejerpz/mod-plugin-builder)
 
-Update all the submodules:
+Note.
 
-`git submodule update --init --recursive`
+mod-dwarf-controller is compatible with newlib and not picolibc of the armm gcc compiler 
+---
 
-## 3. Compile
+## 2. Setup `mod-custom-image`
 
-### MOD Dwarf controller firmware
+Clone the repository:
 
-`cd mod-dwarf-controller`
+```bash
+git clone git@github.com:sejerpz/alabs-mod-custom-images.git
+```
 
-`make moddwarf`
+Update all submodules:
 
-### Mod UI tools C++ library
+```bash
+./create-image update
+```
 
-T.B.D.
+---
 
-## 4. Build a custom image
+## 3. Download the base image
 
-### Download the base image
+Download the official Open Image from the MOD website.  
+Your custom image will be built on top of it.
 
-From the MOD site download the Open Image your custom image will be based on:
+Available images:
 
-[MOD Open Images](https://wiki.mod.audio/wiki/Open_Images)
+- [MOD Open Images](https://wiki.mod.audio/wiki/Open_Images)
 
-E.g. (see the above link for all available custom images)
+Example:
 
-`wget https://download.mod.audio/releases/open/moddwarf-v1.13.5.3315.tar`
+```bash
+wget https://download.mod.audio/releases/open/moddwarf-v1.13.5.3315.tar
+```
 
-### The create-image script
+---
 
-Use the create script to build your custom image ready for installing on the MOD Dwarf:
+## 4. Build the custom image
 
-`./create-image moddwarf-v1.13.5.3315.tar mycustom1`
+Use:
 
-where:
+```bash
+./create-image build <base-image> <custom-build-name>
+```
 
-* **moddwarf-v1.13.5.3315.tar**: is the base image you downloaded from the MOD site
-* **mycustom1**: is the name of you custom build, I usually use *alabs+Version* e.g. _alabs1_
+Example:
 
+```bash
+./create-image build moddwarf-v1.13.5.3315.tar alabs13
+```
 
+Where:
 
+- **moddwarf-v1.13.5.3315.tar** is the official base image downloaded from the MOD website
+- **alabs13** is the name of your custom build
 
+I usually use the format `alabs<version>`, for example:
 
+- `alabs1`
+- `alabs13`
+- `alabs14`

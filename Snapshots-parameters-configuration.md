@@ -52,7 +52,7 @@ This is the icon meaning:
 
 ## Configuring Snapshot bindings on the settings view
 
-![Settings](/sejerpz/alabs-mod-custom-images/wiki/images/snapshot-config/settings.png)
+![Settings](/sejerpz/alabs-mod-custom-images/wiki/images/snapshot-config/settings.jpg)
 
 On this dialog you see the plugin icon like on the constructor, by clicking it you will bind/unbind all parameters to snapshots.
 

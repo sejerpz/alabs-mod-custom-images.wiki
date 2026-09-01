@@ -16,6 +16,6 @@ When you select a binding, by clicking on its cell you have access to the follow
 2) You can delete the binding with the Delete button
 3) You can also rearrange the binding using drag & drop:
 
-![Dialog drag & drop](/sejerpz/alabs-mod-custom-images/wiki/images/binding-overview/dialog-dndpng)
+![Dialog drag & drop](/sejerpz/alabs-mod-custom-images/wiki/images/binding-overview/dialog-dnd.png)
 
 

@@ -7,16 +7,15 @@ The goal of this project is to extend the standard firmware with additional feat
 
 These custom images introduce several enhancements, including for example:
 
+- TONE3000 integration: browse and download NAM captures, cabinet and reverb IRs straight into the plugin that loads them
 - Port groups support in mod-ui settings
 - A new **performance view**
 - More flexible **snapshot parameter control**  
-- **On-device editing** of pedalboard parameters
-- An on-device **pedalboard builder**: add, wire, bind and remove effects from the Dwarf
+- An on-device **pedalboard builder**: add, wire, bind, remove effects and change parameters from the Dwarf without a PC
 - AB Compare 
 - Pedalboard global bindings overview 
 - Presets assignment selection
 - Per effect audio monitor levels
-- **TONE3000 integration**: browse and download NAM captures, cabinet and reverb IRs straight into the plugin that loads them
 - **Folders in plugin file selectors**: navigate your models by directory instead of scrolling one flat list
 - **Cable teleporting**: cut a long cable in two and give it a name, instead of drawing it across the whole board
 - **Plugin CPU monitor**: per-plugin CPU usage, and which plugins actually sit on the critical path

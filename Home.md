@@ -10,7 +10,8 @@ These custom images introduce several enhancements, including for example:
 - Port groups support in mod-ui settings
 - A new **performance view**
 - More flexible **snapshot parameter control**  
-- **On-device editing** of pedalboard parameters 
+- **On-device editing** of pedalboard parameters
+- An on-device **pedalboard builder**: add, wire, bind and remove effects from the Dwarf
 - AB Compare 
 - Pedalboard global bindings overview 
 - Presets assignment selection

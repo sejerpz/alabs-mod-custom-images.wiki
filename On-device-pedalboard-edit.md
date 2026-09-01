@@ -90,7 +90,7 @@ The first time it is opened the device reads the full list of installed plugins,
 take a few seconds: a **READING PLUGIN LIST / FIRST TIME ONLY** notice is shown. It is
 instant from then on.
 
-<img src="/sejerpz/alabs-mod-custom-images/wiki/images/hmi/builder-add.png" width="600">
+<img src="/sejerpz/alabs-mod-custom-images/wiki/images/hmi/builder-plugin-add.png" width="600">
 
 **Encoder 1**: to scroll the categories
 

@@ -186,7 +186,8 @@ a time.
 
 **Back**: to step back one stage, or to close
 
-**Add** / **Del**: to create a connection, or to remove the armed one
+**Add** / **Del** / **Select**: to start a connection, to remove the armed one, or to take
+what is under the cursor
 
 **Button 3**: to filter by signal type, `AUDIO` → `MIDI` → `CV`
 
@@ -212,20 +213,23 @@ With no row armed, button 2 reads **Add**. It takes four steps, and at each one 
 returns to the previous one.
 
 1. **Press Add.** The ports of the block you are starting from are listed, inputs first, then
-   outputs. Choose one with encoder 2 and click.
+   outputs. Move with encoder 2 and press **Select**.
 2. **Choose the destination on the map.** The graph comes back, but only blocks you can
    actually reach are selectable: anything of the wrong type or already full is skipped. Move
-   with encoder 2 and click to choose.
-3. **Choose the destination port** from the list with encoder 2, and click.
+   with encoder 2 and press **Select**.
+3. **Choose the destination port** from the list with encoder 2 and press **Select**.
 4. The cable is made and you are returned to the connection list, updated.
+
+The second button reads **Select** at every one of these steps: one gesture walks the whole
+of building a connection, and the encoder is only ever for moving.
 
 The signal type and the direction are settled by the port you chose in step 1: start from an
 output and you are offered only inputs, and the other way round. There is no way to build an
 impossible connection.
 
-During step 2, **button 2** switches between `GRAPH` and `LIST`: the same choice can be made
-on the drawing or on an alphabetical list, whichever suits. There is no **Add** entry during
-the intermediate steps — a connection is already being made.
+During step 2 the destination can be chosen on the drawing or on an alphabetical list,
+whichever suits: **footswitches B and C** switch between them exactly as they do over the
+board itself, and the lit switch says which one is on screen.
 
 <img src="/sejerpz/alabs-mod-custom-images/wiki/images/hmi/builder-connection-pick.png" width="600">
 

@@ -40,6 +40,8 @@
 
 [Wi-Fi](https://github.com/sejerpz/alabs-mod-custom-images/wiki/WiFi)
 
+[Diagnostics report](https://github.com/sejerpz/alabs-mod-custom-images/wiki/Diagnostics)
+
 # Developers
 
 [Build a custom image](https://github.com/sejerpz/alabs-mod-custom-images/wiki/Build-a-custom-image)

@@ -31,7 +31,7 @@ The Starless image adds:
   web interface and by the device settings
 
 The sources, the patches and all the technical details are in the
-[dwarf-wifi](https://github.com/sejerpz/dwarf-wifi) repository.
+[alabs-mod-wifi](https://github.com/sejerpz/alabs-mod-wifi) repository.
 
 ## Compatibility
 
@@ -84,7 +84,7 @@ and the information about the dongle:
 |---|---|
 | Adapter | manufacturer, product and USB ID of the dongle |
 | Chip | chip and firmware version |
-| Driver | `rtl8xxxu (dwarf-wifi)` is the Starless driver, `(kernel)` the original driver of the image |
+| Driver | `rtl8xxxu (alabs-mod-wifi)` is the Starless driver, `(kernel)` the original driver of the image |
 | Access point | whether the dongle supports the access point mode, and how many clients it accepts |
 | Signal, Speed | quality of the connection to your network (client mode) |
 | Clients | devices connected to the access point (access point mode) |
@@ -177,6 +177,6 @@ The USB cable connection (`192.168.51.1`) keeps working as before, in both modes
 
 ## More information
 
-The [dwarf-wifi](https://github.com/sejerpz/dwarf-wifi) repository contains the driver sources and
+The [alabs-mod-wifi](https://github.com/sejerpz/alabs-mod-wifi) repository contains the driver sources and
 patches, how the driver was backported to the Dwarf kernel, the manual installation, the `wifi-ap`
 commands and the troubleshooting of the access point.

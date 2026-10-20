@@ -38,6 +38,8 @@
 
 [CRASH Screen](https://github.com/sejerpz/alabs-mod-custom-images/wiki/Dwarf-controller-crash-screen)
 
+[Wi-Fi](https://github.com/sejerpz/alabs-mod-custom-images/wiki/WiFi)
+
 # Developers
 
 [Build a custom image](https://github.com/sejerpz/alabs-mod-custom-images/wiki/Build-a-custom-image)

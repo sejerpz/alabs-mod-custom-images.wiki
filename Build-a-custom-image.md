@@ -5,7 +5,11 @@ A custom image is built on top of an official MOD **Open Image**. The `create-im
 - rebuilds the HMI (controller) firmware from source
 - builds `mod-host` and the `mod-ui` native library (`libmod_utils.so`) inside a Docker build environment
 - replaces `mod-ui`, `mod-host` and (on the Dwarf) the HMI firmware in the official image
+- adds the aLabs components: the [diagnostics report](https://github.com/sejerpz/alabs-mod-custom-images/wiki/Diagnostics)
+  (Dwarf only) and the [WiFi access point](https://github.com/sejerpz/alabs-mod-custom-images/wiki/WiFi), when released for the platform
 - writes the new version information and checksums, then repacks everything as a new `.tar` image
+
+No root password is needed: the system files of the image are handled with `fakeroot`.
 
 Supported platforms:
 
@@ -19,20 +23,39 @@ Supported platforms:
 
 ## 1. Prerequisites
 
-You need a Linux host with:
-
-- `git`, with an SSH key registered on GitHub (the submodules use `git@github.com:` URLs)
-- `docker`
-- `sudo` (the system image is extracted and repacked as root to keep file ownership and permissions)
-- `tar`, `xz`, `sha1sum`, `uuidgen`
-- the ARM bare-metal toolchain to build the HMI firmware, which is built **on the host**, not inside Docker:
+You need a Linux host. On Debian or Ubuntu install:
 
 ```bash
-sudo apt install gcc-arm-none-eabi libnewlib-arm-none-eabi
+sudo apt install docker.io gcc-arm-none-eabi libnewlib-arm-none-eabi make python3 python3-setuptools fakeroot kmod git curl uuid-runtime
 ```
+
+| Package | Used for |
+|---|---|
+| `docker.io` | building mod-ui, mod-host and their libraries for the device, in the build container |
+| `gcc-arm-none-eabi`, `libnewlib-arm-none-eabi` | the HMI firmware, built **on the host**, not inside Docker: compiler and C library of the microcontroller (newlib-nano) |
+| `make` | the HMI firmware |
+| `python3`, `python3-setuptools` | installing mod-ui in the image with its `setup.py` |
+| `fakeroot` | changing the system files of the image and packing them owned by root, without being root |
+| `kmod` | `depmod`, for the kernel module of the WiFi adapter |
+| `git`, `curl` | submodules and dependencies, the alabs-mod-wifi release |
+| `uuid-runtime` | `uuidgen`, the name of the build container |
+
+`tar`, `xz` and the usual coreutils (`sha1sum`, `sha256sum`, `mktemp`...) are needed too: they are part of every installation.
+
+Docker has to work without `sudo`: add your user to the `docker` group, then log in again.
+
+```bash
+sudo usermod -aG docker $USER
+```
+
+The submodules use `git@github.com:` URLs: you need an SSH key registered on GitHub.
 
 Note:
 the controller firmware is compatible with **newlib**, not with **picolibc**, of the ARM GCC compiler.
+The bare-metal compiler has no C library of its own: the firmware links newlib-nano (`nano.specs`), the
+empty system calls of `nosys.specs` and, in the debug build, the semihosting of `rdimon.specs`, all from
+`libnewlib-arm-none-eabi`. Debian installs it as a recommended package of `gcc-arm-none-eabi`, but not
+with `--no-install-recommends`.
 
 See the respective repositories for more details:
 
@@ -46,6 +69,11 @@ See the respective repositories for more details:
 `mod-host` and `libmod_utils.so` are cross compiled inside a Docker container created from the
 `mod-plugin-builder` Docker image. The script expects one image per platform, named
 `<platform>:latest` (for example `moddwarf-new:latest`).
+
+The official MOD Audio documentation of the Docker images of mod-plugin-builder, with the commands for every
+device and the expected result, is
+[How build Plugins using Docker](https://wiki.mod.audio/wiki/How_build_Plugins_using_Docker) on the MOD wiki.
+The steps below are what `create-image` needs from it.
 
 Build it from a `mod-plugin-builder` checkout:
 
@@ -67,6 +95,12 @@ Building the image takes a long time (it builds the whole toolchain and the libr
 The image must provide `hylia`, `fftw3` and `fftw3f`. The `full` target includes all of them; the lighter `dev`
 target does not include `fftw3`, so the build would stop with `fftw3.......: not found`.
 `cc-master` (`cc_client`) is not needed in the image: it is built automatically the first time you build a custom image.
+
+To use another Docker image for a single build, for example one with more libraries, set `ALABS_DOCKER_IMAGE`:
+
+```bash
+ALABS_DOCKER_IMAGE=moddwarf-new-dev-complete:latest ./create-image moddwarf-new build moddwarf-v1.13.5.3315.tar stls13
+```
 
 ---
 
@@ -90,7 +124,8 @@ Update all submodules and dependencies:
 
 The `update` command:
 
-- updates the `mod-ui`, `mod-host` and `mod-dwarf-controller` submodules to the latest commit of their `starless` branch
+- updates the `mod-ui`, `mod-host`, `mod-dwarf-controller` and `alabs-mod-diagnostics-logs` submodules to the latest
+  commit of the branch set in `.gitmodules` (`starless`, `main` for `alabs-mod-diagnostics-logs`)
   (`git submodule update --init --remote --recursive`) and stages the new submodule revisions with `git add`
 - clones [cc-master](https://github.com/mod-audio/cc-master) in `deps/cc-master`, if it is not already there
 
@@ -112,6 +147,16 @@ If a `keys/` directory exists in the repository root, its content is copied into
 It is used, for example, for the `t3k_api_key.pub` file of the
 [TONE3000 integration](https://github.com/sejerpz/alabs-mod-custom-images/wiki/Tone3000-integration).
 The directory is listed in `.gitignore` and is never committed.
+
+### Settings in `config.sh`
+
+- `ALABS_MOD_WIFI_VERSION` and `ALABS_MOD_WIFI_SHA256`: the release of
+  [alabs-mod-wifi](https://github.com/sejerpz/alabs-mod-wifi) put in the image. The archive is downloaded once in `deps/`
+  and used only if its sha256 matches; a platform with an empty sha256 gets an image without WiFi access point.
+- `ALABS_FEEDBACK_URL`: the forum topic opened by the "Send feedback or report a problem" button of the web interface.
+  It is written in the image as the `MOD_FEEDBACK_URL` environment variable of mod-ui, with a systemd drop-in
+  (`/etc/systemd/system/mod-ui.service.d/feedback.conf`). Empty: mod-ui keeps its default, the Beta Testing category
+  of the MOD forum.
 
 ---
 
@@ -146,17 +191,17 @@ Run the script from the repository root (the current directory is used as the so
 Example:
 
 ```bash
-./create-image moddwarf-new build moddwarf-v1.13.5.3315.tar alabs13
+./create-image moddwarf-new build moddwarf-v1.13.5.3315.tar stls13
 ```
 
 Where:
 
 - **moddwarf-new** is the target platform (`moddwarf-new`, `modduox-new` or `modduo-new`)
 - **moddwarf-v1.13.5.3315.tar** is the official base image downloaded from the MOD website
-- **alabs13** is the name of your custom build
+- **stls13** is the name of your custom build
 
 The script prints a summary of the configuration and waits for **ENTER** before starting.
-During the build it asks for your `sudo` password.
+It does not ask for a password.
 
 The build steps are:
 
@@ -165,24 +210,51 @@ The build steps are:
    - build and install `cc-master` in the staging directory, if `cc_client` is not found
    - check that `cc_client`, `hylia` and `fftw3` are available
    - build `mod-ui/utils` (`libmod_utils.so`) and `mod-host`
-3. extract the base image and its `system.tar.xz`
+
+   if this step fails the script stops, no image is made
+3. extract the base image and its `system.tar.xz`, under `fakeroot`
 4. replace in the system image:
-   - `mod-ui`: the `mod` and `modtools` Python packages and the web interface (`/usr/share/mod/html`)
+   - `mod-ui`, installed by its `setup.py` as MOD does (see below): the `mod` and `modtools` Python packages and the
+     web interface (`/usr/share/mod/html`)
    - `mod-host`: `mod-host`, `mod-host.so`, `fake-input.so` and `mod-monitor.so`
+   - the alabs-mod-wifi release, if any for the platform, and `depmod` for its kernel module
+   - on the Dwarf, the diagnostics report: `/usr/bin/diagnostics-logs` and its providers
+   - the systemd drop-in with the feedback link, if `ALABS_FEEDBACK_URL` is set
    - the API keys from `keys/`, if present
    - on the Dwarf, the HMI firmware (`mod-dwarf-controller.bin`) and its debug symbols (`mod-dwarf-controller.dbg`)
 5. write the version information: `/etc/mod-release/release`, `/etc/mod-release/system`,
    `/etc/mod-release/controller` (Dwarf only) and the `VERSIONS` file of the image
 6. repack `system.tar.xz`, regenerate `SHA1SUMS` and pack the new image
 
+### How the system files are handled
+
+The system files are extracted, changed and repacked as your user, through `fakeroot`: it keeps in a state file the
+owners, modes and device nodes they would have as root, and the repacked `system.tar.xz` gets them. Every file of the
+new image is owned by root, as in the official one, without `sudo`.
+
+### How mod-ui is installed
+
+mod-ui is installed with its `setup.py`, the way the official images do: a file that `setup.py` does not list is not in
+the image either, so a missing entry shows up in the custom image before it reaches MOD. The script:
+
+- runs `setup.py build_py`, not `build`: the `build` of `setup.py` runs `make -C utils` with the host compiler, while
+  `libmod_utils.so` is already built for the device in the Docker container
+- runs `setup.py install` in a temporary folder, without `.pyc` files (the host Python is not the 3.4 of the device),
+  with every directory explicit (the Python of Debian turns `--prefix=/usr` into `/usr/local`)
+- leaves out `/usr/bin/mod-ui` and the egg-info, which the image already has for its Python 3.4, and
+  `default.pedalboard`, which the image has for its platform
+- copies the result in the system image, owned by root
+
+When you add a file to the web interface, add it to the `data_files` of `setup.py` too.
+
 The result is created in the repository root:
 
 ```
-moddwarf-v1.13.5.3315-alabs13.tar
-moddwarf-v1.13.5.3315-alabs13.tar.sha1
+moddwarf-v1.13.5.3315-stls13.tar
+moddwarf-v1.13.5.3315-stls13.tar.sha1
 ```
 
-and the device reports the release `v1.13.5.3315-alabs13`.
+and the device reports the release `v1.13.5.3315-stls13`.
 
 Note:
 on the **MOD Duo** and **MOD Duo X** the HMI firmware is compiled, but the image keeps the original firmware
@@ -190,13 +262,12 @@ of the base image. Only on the **MOD Dwarf** is the custom HMI firmware installe
 
 ### Custom build name
 
-I usually use the format `alabs<version>`, for example:
+I usually use the format `stls<version>`, for example:
 
-- `alabs1`
-- `alabs13`
-- `alabs14`
+- `stls1`
+- `stls13`
+- `stls14`
 
-with an optional quality letter: `a` for alpha (`alabs2a`), `b` for beta (`alabs3b`), none for a stable release.
 See the [Versioning](https://github.com/sejerpz/alabs-mod-custom-images#versioning) section of the README.
 
 ---
@@ -206,14 +277,14 @@ See the [Versioning](https://github.com/sejerpz/alabs-mod-custom-images#versioni
 The `release` command runs `update` and then `build`, so the image is built from the latest sources:
 
 ```bash
-./create-image moddwarf-new release moddwarf-v1.13.5.3315.tar alabs13
+./create-image moddwarf-new release moddwarf-v1.13.5.3315.tar stls13
 ```
 
-The `tag` command creates an annotated tag (`aLabs release <version>`) on `mod-dwarf-controller`, `mod-ui`, `mod-host`
-and on this repository. It does not need a platform:
+The `tag` command creates an annotated tag (`aLabs release <version>`) on `mod-dwarf-controller`, `mod-ui`, `mod-host`,
+`alabs-mod-diagnostics-logs` and on this repository. It does not need a platform:
 
 ```bash
-./create-image tag alabs13
+./create-image tag stls13
 ```
 
 Tags are only created locally. The Duo and Duo X controllers are not tagged.
@@ -223,7 +294,8 @@ A typical release flow:
 1. build the image with `release`
 2. commit the updated submodule revisions (`update` stages them, but does not commit them)
 3. tag the repositories with `tag`
-4. push the tags, for example `git push origin alabs13` and `git -C mod-ui push origin alabs13` (the same for `mod-host` and `mod-dwarf-controller`)
+4. push the tags, for example `git push origin stls13` and `git -C mod-ui push origin stls13` (the same for `mod-host`,
+   `mod-dwarf-controller` and `alabs-mod-diagnostics-logs`)
 5. publish the `.tar` and `.tar.sha1` files in the [releases](https://github.com/sejerpz/alabs-mod-custom-images/releases)
 
 ---

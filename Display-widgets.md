@@ -42,11 +42,15 @@ bindings where they are.
 Load a pedalboard with at least one plugin that has widgets, then open **Device → Display** on the constructor
 toolbar (the **Device** menu also holds the usual **Bindings**).
 
+![Device menu](/sejerpz/alabs-mod-custom-images/wiki/images/display-widgets/device-menu.png)
+
 The dialog, **Device Display**, has two sides:
 
 - on the **left** the widgets of the pedalboard
 - on the **right** the page in view: a drawing of the display with its areas and, below it, the controls of the
   device with what they are bound to on that page
+
+![Device Display dialog, the Level widget placed on column 1](/sejerpz/alabs-mod-custom-images/wiki/images/display-widgets/dialog.png)
 
 ### The widget list
 
@@ -75,7 +79,7 @@ widget they show. Clicking a taken area selects its widget.
 ### Placing a widget
 
 1. Select the widget in the list. The band above the drawing reads **Place:** with the widget name, its plugin
-   and its size.
+   and the size it needs, for example `At least 16 × 8 px · looks best at 40 × 37 px`.
 2. Choose the page and the subpage.
 3. Click the **cells** of the drawing. The cells you can use are lit; the ones of the area closest to the widget
    size are preselected. Each click adds a cell to the selection or takes it out: clicking *Column 1* then
@@ -103,6 +107,8 @@ Below the drawing, **Controls · Page N** shows the knobs and the footswitches o
 Switch ports (toggles and triggers) go to footswitches, the other ones to knobs. A port that is already bound is
 shown where it is and left alone.
 
+![Bricks on the full screen, its ports bound on save](/sejerpz/alabs-mod-custom-images/wiki/images/display-widgets/bound-on-save.png)
+
 ### Assign automatically
 
 **Assign automatically** does it all for you: it chooses the page, the area closest to the widget size and the
@@ -110,6 +116,8 @@ controls for its suggested ports, nearest to the widget first.
 
 Nothing is applied yet: the band reads **Proposal:** with the page and the area, and the proposed controls are
 marked `proposed`.
+
+![Assign automatically: the proposal](/sejerpz/alabs-mod-custom-images/wiki/images/display-widgets/assign-automatically.png)
 
 **Accept**: to take the proposal
 

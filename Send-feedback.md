@@ -27,6 +27,8 @@ The **Report a problem** window opens with a text ready to fill in:
 
 ```
 
+![Report a problem window](/sejerpz/alabs-mod-custom-images/wiki/images/send-feedback/report-a-problem.png)
+
 Below it, after a few seconds, the system details are added: the image version, the device and its controller
 firmware, the uptime, the xruns, the loaded pedalboard and the browser. On the images that include the
 [diagnostics tool](https://github.com/sejerpz/alabs-mod-custom-images/wiki/Diagnostics) the text also gets the

@@ -15,6 +15,8 @@ web interface.
 3. Click another element to read about it, as many times as you want.
 4. Click **Help** again, or press **`Esc`**, to go back to normal operation.
 
+![Quick help on the CPU and RAM meters](/sejerpz/alabs-mod-custom-images/wiki/images/quick-help/quick-help.png)
+
 While Quick help is active, a click only shows the help: it does not press the button or change the control
 you clicked. You can explore the interface without fear of changing your pedalboard.
 

@@ -17,6 +17,8 @@ discover. The **port menu** collects them in one place.
 | **Toggle VU Meter** | `v` | Shows or hides the [level monitor](https://github.com/sejerpz/alabs-mod-custom-images/wiki/Per-Effect-Ouput-Level-Monitor) of the signal on that cable |
 | **Disconnect** | | Removes the cable |
 
+![Port menu on a jack with two cables](/sejerpz/alabs-mod-custom-images/wiki/images/port-menu/port-menu.png)
+
 When the jack has more cables, the items act on all of them and say so: **Split cables**, **Toggle VU Meters**,
 **Disconnect all**.
 

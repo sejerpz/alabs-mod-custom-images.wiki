@@ -21,6 +21,8 @@ Open the web interface, click the settings icon in the bottom bar (**Go to setti
 
 They are all **off by default**. A change applies immediately, and is remembered after a reboot.
 
+![Midi Controllers settings](/sejerpz/alabs-mod-custom-images/wiki/images/midi/midi-controllers.png)
+
 ---
 
 ## Enable Midi feedback

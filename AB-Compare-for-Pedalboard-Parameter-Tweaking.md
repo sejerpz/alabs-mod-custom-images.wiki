@@ -1,3 +1,5 @@
+![MOD Duo: available](https://img.shields.io/badge/MOD%20Duo-available-2ea44f) ![MOD Duo X: available](https://img.shields.io/badge/MOD%20Duo%20X-available-2ea44f) ![MOD Dwarf: available](https://img.shields.io/badge/MOD%20Dwarf-available-2ea44f)
+
 ## How to use
 
 Suppose you want to adjust some parameters on a pedalboard and quickly compare your changes with the previous state.

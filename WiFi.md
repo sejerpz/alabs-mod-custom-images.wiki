@@ -1,5 +1,7 @@
 # Wi-Fi
 
+![MOD Duo: not available](https://img.shields.io/badge/MOD%20Duo-not%20available-lightgrey) ![MOD Duo X: in development](https://img.shields.io/badge/MOD%20Duo%20X-in%20development-orange) ![MOD Dwarf: available](https://img.shields.io/badge/MOD%20Dwarf-available-2ea44f)
+
 The MOD Dwarf has no built-in Wi-Fi, but the Starless image supports **USB Wi-Fi dongles** plugged
 into the Dwarf's USB host port. With a supported dongle (see [Compatibility](#compatibility)) the Dwarf can:
 

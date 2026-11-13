@@ -1,5 +1,7 @@
 # TONE3000 integration
 
+![MOD Duo: available](https://img.shields.io/badge/MOD%20Duo-available-2ea44f) ![MOD Duo X: available](https://img.shields.io/badge/MOD%20Duo%20X-available-2ea44f) ![MOD Dwarf: available](https://img.shields.io/badge/MOD%20Dwarf-available-2ea44f)
+
 Starless has partnered with **TONE3000** to give you access to a large library of
 Neural Amp Modeler (NAM) captures and impulse responses of real analog gear, created
 by a community of musicians.

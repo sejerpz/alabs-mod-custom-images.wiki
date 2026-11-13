@@ -1,5 +1,7 @@
 # Diagnostics report
 
+![MOD Duo: not available](https://img.shields.io/badge/MOD%20Duo-not%20available-lightgrey) ![MOD Duo X: not available](https://img.shields.io/badge/MOD%20Duo%20X-not%20available-lightgrey) ![MOD Dwarf: available](https://img.shields.io/badge/MOD%20Dwarf-available-2ea44f)
+
 When something doesn't work and you ask for help in a forum post or in an
 [issue](https://github.com/sejerpz/alabs-mod-custom-images/issues), the first questions are always the same:
 which image are you running, which services are active, which USB devices are connected...

@@ -1,3 +1,5 @@
+![MOD Duo: available](https://img.shields.io/badge/MOD%20Duo-available-2ea44f) ![MOD Duo X: available](https://img.shields.io/badge/MOD%20Duo%20X-available-2ea44f) ![MOD Dwarf: available](https://img.shields.io/badge/MOD%20Dwarf-available-2ea44f)
+
 The new function can be reached with the Bindings button on the constructor toolbar
 
 ![Access the binding overview](/sejerpz/alabs-mod-custom-images/wiki/images/binding-overview/open-button.png)

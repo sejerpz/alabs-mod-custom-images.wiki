@@ -1,5 +1,7 @@
 # Cable teleporting
 
+![MOD Duo: available](https://img.shields.io/badge/MOD%20Duo-available-2ea44f) ![MOD Duo X: available](https://img.shields.io/badge/MOD%20Duo%20X-available-2ea44f) ![MOD Dwarf: available](https://img.shields.io/badge/MOD%20Dwarf-available-2ea44f)
+
 On a large pedalboard a few long cables crossing the whole canvas make everything else
 harder to read. **Cable teleporting** lets you cut any cable in two: the connection stays
 exactly as it was, but instead of one long wire you get a short stub with a label at each

@@ -1,5 +1,7 @@
 # MOD-UI Port Groups Support
 
+![MOD Duo: available](https://img.shields.io/badge/MOD%20Duo-available-2ea44f) ![MOD Duo X: available](https://img.shields.io/badge/MOD%20Duo%20X-available-2ea44f) ![MOD Dwarf: available](https://img.shields.io/badge/MOD%20Dwarf-available-2ea44f)
+
 Now **MOD-UI** supports **port group information**, which allows for a more organized and pleasant UI, especially for plugins with a large number of parameters.
 
 ## Example: Tap Equalizer

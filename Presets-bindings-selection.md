@@ -1,3 +1,5 @@
+![MOD Duo: available](https://img.shields.io/badge/MOD%20Duo-available-2ea44f) ![MOD Duo X: available](https://img.shields.io/badge/MOD%20Duo%20X-available-2ea44f) ![MOD Dwarf: available](https://img.shields.io/badge/MOD%20Dwarf-available-2ea44f)
+
 The Starless firmware allows you to assign one or more presets to footswitch bindings.
 
 For example, if an effect provides multiple presets (e.g. 10 presets), you can choose which presets should be triggered by the Dwarf footswitches.

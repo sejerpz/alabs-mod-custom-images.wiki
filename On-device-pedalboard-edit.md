@@ -1,3 +1,5 @@
+![MOD Duo: not available](https://img.shields.io/badge/MOD%20Duo-not%20available-lightgrey) ![MOD Duo X: in development](https://img.shields.io/badge/MOD%20Duo%20X-in%20development-orange) ![MOD Dwarf: available](https://img.shields.io/badge/MOD%20Dwarf-available-2ea44f)
+
 # Use
 
 The firmware includes a builder that lets you assemble a pedalboard from the device itself:

@@ -1,5 +1,7 @@
 # Multiple plugin selection
 
+![MOD Duo: available](https://img.shields.io/badge/MOD%20Duo-available-2ea44f) ![MOD Duo X: available](https://img.shields.io/badge/MOD%20Duo%20X-available-2ea44f) ![MOD Dwarf: available](https://img.shields.io/badge/MOD%20Dwarf-available-2ea44f)
+
 Reorganising a pedalboard one plugin at a time is slow. The constructor now supports
 selecting a group of plugins and acting on all of them at once.
 

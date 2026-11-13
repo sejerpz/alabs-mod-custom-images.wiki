@@ -1,5 +1,7 @@
 # Audio Level Monitor
 
+![MOD Duo: available](https://img.shields.io/badge/MOD%20Duo-available-2ea44f) ![MOD Duo X: available](https://img.shields.io/badge/MOD%20Duo%20X-available-2ea44f) ![MOD Dwarf: available](https://img.shields.io/badge/MOD%20Dwarf-available-2ea44f)
+
 The **Audio Level Monitor** feature lets you visualize the signal level of any audio effect in real time, directly from its output jack. This is useful for debugging your signal chain, detecting clipping, and understanding how each effect contributes to the overall mix.
 
 ---

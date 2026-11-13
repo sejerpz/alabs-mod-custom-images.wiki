@@ -1,5 +1,7 @@
 # Plugin CPU monitor
 
+![MOD Duo: available](https://img.shields.io/badge/MOD%20Duo-available-2ea44f) ![MOD Duo X: available](https://img.shields.io/badge/MOD%20Duo%20X-available-2ea44f) ![MOD Dwarf: available](https://img.shields.io/badge/MOD%20Dwarf-available-2ea44f)
+
 The CPU bar in the status area tells you how loaded the device is, but not *what* is
 loading it. The **Plugin CPU monitor** breaks that number down per plugin, so you can see
 which effects are expensive and — more usefully — which ones are actually worth removing.
@@ -65,7 +67,7 @@ you get xruns.
 * The chain total adds up peaks that rarely all happen in the same cycle, so it is a worst
   case rather than a prediction, and reads higher than the CPU meter.
 * Work a plugin hands off to a background thread is not counted here.
-* The panel is fed by the audio host, so it requires a matching `mod-host`; it is available
-  on the Dwarf.
+* The panel is fed by the audio host, so it requires a matching `mod-host`: the one included
+  in the Starless image.
 
 > The **(i)** button next to the title shows this explanation inside the interface itself.

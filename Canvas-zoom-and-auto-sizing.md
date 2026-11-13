@@ -1,5 +1,7 @@
 # Canvas zoom and auto-sizing
 
+![MOD Duo: available](https://img.shields.io/badge/MOD%20Duo-available-2ea44f) ![MOD Duo X: available](https://img.shields.io/badge/MOD%20Duo%20X-available-2ea44f) ![MOD Dwarf: available](https://img.shields.io/badge/MOD%20Dwarf-available-2ea44f)
+
 Two changes that make large pedalboards practical to work with: the canvas now grows and
 shrinks to fit what is on it, and the mouse wheel zooms again.
 

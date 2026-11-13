@@ -1,5 +1,7 @@
 # Stereo cables
 
+![MOD Duo: available](https://img.shields.io/badge/MOD%20Duo-available-2ea44f) ![MOD Duo X: available](https://img.shields.io/badge/MOD%20Duo%20X-available-2ea44f) ![MOD Dwarf: available](https://img.shields.io/badge/MOD%20Dwarf-available-2ea44f)
+
 A stereo connection between two plugins is really two cables, left and right, following
 almost the same path. Drawing both doubles the clutter without telling you anything you
 did not already know.

@@ -22,3 +22,41 @@ These custom images introduce several enhancements, including for example:
 - Stereo cables: a matched left/right pair is drawn as one cable for less visual clutter
 - Canvas auto-sizing and mouse-wheel zoom: the canvas grows and shrinks with its contents, and the wheel zooms
 - Multiple plugin selection: marquee-select a group of plugins, then move or delete them together
+
+## Device support
+
+The Starless images are built for the **MOD Duo**, the **MOD Duo X** and the **MOD Dwarf**.
+At the top of every feature page, a badge for each device tells you where the feature is available:
+
+| Badge | Meaning |
+|---|---|
+| ![MOD Dwarf: available](https://img.shields.io/badge/MOD%20Dwarf-available-2ea44f) | the feature is in the Starless image of the device |
+| ![MOD Duo X: in development](https://img.shields.io/badge/MOD%20Duo%20X-in%20development-orange) | the feature is being developed for the device, it is not in the image yet |
+| ![MOD Duo: not available](https://img.shields.io/badge/MOD%20Duo-not%20available-lightgrey) | the feature is not available on the device |
+
+The features of the web interface are the same on every device. The features of the device screen
+(the on-device builder, the device settings, the crash screen, the Wi-Fi page) need the Starless controller
+firmware, today available on the Dwarf and in development for the Duo X.
+
+| Feature | MOD Duo | MOD Duo X | MOD Dwarf |
+|---|:---:|:---:|:---:|
+| [Performance view](https://github.com/sejerpz/alabs-mod-custom-images/wiki/Performance-view) | ✔ | ✔ | ✔ |
+| [Snapshot parameters config](https://github.com/sejerpz/alabs-mod-custom-images/wiki/Snapshots-parameters-configuration) | ✔ | ✔ | ✔ |
+| [Port groups](https://github.com/sejerpz/alabs-mod-custom-images/wiki/Plugin-UI-port-grouping) | ✔ | ✔ | ✔ |
+| [AB Compare](https://github.com/sejerpz/alabs-mod-custom-images/wiki/AB-Compare-for-Pedalboard-Parameter-Tweaking) | ✔ | ✔ | ✔ |
+| [Per effect output level monitor](https://github.com/sejerpz/alabs-mod-custom-images/wiki/Per-Effect-Ouput-Level-Monitor) | ✔ | ✔ | ✔ |
+| [Bindings overview](https://github.com/sejerpz/alabs-mod-custom-images/wiki/Bindings-overview) | ✔ | ✔ | ✔ |
+| [Presets binding assign](https://github.com/sejerpz/alabs-mod-custom-images/wiki/Presets-bindings-selection) | ✔ | ✔ | ✔ |
+| [TONE3000 integration](https://github.com/sejerpz/alabs-mod-custom-images/wiki/Tone3000-integration) | ✔ | ✔ | ✔ |
+| [Plugin file browser](https://github.com/sejerpz/alabs-mod-custom-images/wiki/Plugin-file-browser) | ✔ | ✔ | ✔ |
+| [Cable teleporting](https://github.com/sejerpz/alabs-mod-custom-images/wiki/Cable-teleporting) | ✔ | ✔ | ✔ |
+| [Stereo cables](https://github.com/sejerpz/alabs-mod-custom-images/wiki/Stereo-cables) | ✔ | ✔ | ✔ |
+| [Multiple plugin selection](https://github.com/sejerpz/alabs-mod-custom-images/wiki/Multiple-plugin-selection) | ✔ | ✔ | ✔ |
+| [Canvas zoom & auto-sizing](https://github.com/sejerpz/alabs-mod-custom-images/wiki/Canvas-zoom-and-auto-sizing) | ✔ | ✔ | ✔ |
+| [Plugin CPU monitor](https://github.com/sejerpz/alabs-mod-custom-images/wiki/Plugin-CPU-monitor) | ✔ | ✔ | ✔ |
+| [Developer mode](https://github.com/sejerpz/alabs-mod-custom-images/wiki/Developer-mode-features) | ✔ | ✔ | ✔ |
+| [On device edit](https://github.com/sejerpz/alabs-mod-custom-images/wiki/On-device-pedalboard-edit) | - | in development | ✔ |
+| [System Settings](https://github.com/sejerpz/alabs-mod-custom-images/wiki/System-Settings) | - | in development | ✔ |
+| [CRASH Screen](https://github.com/sejerpz/alabs-mod-custom-images/wiki/Dwarf-controller-crash-screen) | - | in development | ✔ |
+| [Wi-Fi](https://github.com/sejerpz/alabs-mod-custom-images/wiki/WiFi) | - | in development | ✔ |
+| [Diagnostics report](https://github.com/sejerpz/alabs-mod-custom-images/wiki/Diagnostics) | - | - | ✔ |

@@ -57,6 +57,9 @@ Click on any **audio level widget** to mirror its signal on the **large audio le
 
 > **Note:** The `Shift` modifier is required to toggle the monitor. A plain click on the output jack performs the standard jack connection behaviour.
 
+On a jack with cables, the monitor can also be toggled by hovering the jack and pressing **`v`**, or from the
+[port menu](https://github.com/sejerpz/alabs-mod-custom-images/wiki/Port-menu) (right-click → **Toggle VU Meter**).
+
 ---
 
 ## Tips

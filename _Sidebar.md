@@ -32,6 +32,14 @@
 
 [Plugin CPU monitor](https://github.com/sejerpz/alabs-mod-custom-images/wiki/Plugin-CPU-monitor)
 
+[Display widgets](https://github.com/sejerpz/alabs-mod-custom-images/wiki/Display-widgets)
+
+[Port menu](https://github.com/sejerpz/alabs-mod-custom-images/wiki/Port-menu)
+
+[Quick help](https://github.com/sejerpz/alabs-mod-custom-images/wiki/Quick-help)
+
+[MIDI feedback & NRPN](https://github.com/sejerpz/alabs-mod-custom-images/wiki/MIDI-feedback-and-NRPN)
+
 [Developer mode](https://github.com/sejerpz/alabs-mod-custom-images/wiki/Developer-mode-features)
 
 [System Settings](https://github.com/sejerpz/alabs-mod-custom-images/wiki/System-Settings)
@@ -41,6 +49,8 @@
 [Wi-Fi](https://github.com/sejerpz/alabs-mod-custom-images/wiki/WiFi)
 
 [Diagnostics report](https://github.com/sejerpz/alabs-mod-custom-images/wiki/Diagnostics)
+
+[Send feedback](https://github.com/sejerpz/alabs-mod-custom-images/wiki/Send-feedback)
 
 # Developers
 

@@ -13,6 +13,21 @@ To access press the **Menu Button** on the Dwarf:
 
 **Edit**: to enter the builder
 
+**New pedalboard**: to start a new pedalboard and build it from the device
+
+## New pedalboard
+
+You don't need the web UI to start from scratch either.
+
+1. Press the **Menu Button** and choose **New pedalboard**.
+2. The device asks to confirm, because the current pedalboard is replaced: press **confirm** (button 1), or **cancel** (button 3) to
+   keep it.
+3. The new pedalboard is loaded and the builder opens on it, ready to add the first effect.
+
+The new pedalboard is the default pedalboard of the device, with the inputs and the outputs already connected,
+and it has no name: save it to keep it, and it is saved as a new pedalboard. As in the web UI, unsaved changes to
+the pedalboard you replace are lost.
+
 ## Conventions
 
 The device has three encoders and three buttons under the screen. Throughout this page they

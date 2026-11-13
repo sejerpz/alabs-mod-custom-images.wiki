@@ -39,6 +39,9 @@ box removes the teleport and restores the cable.
 | Click the label on the output side | Rename the teleport |
 | Clear the label | Removes the teleport, cable comes back |
 
+The same is in the [port menu](https://github.com/sejerpz/alabs-mod-custom-images/wiki/Port-menu): right-click a
+jack and choose **Split cable** or **Join cable**.
+
 ---
 
 ## Things worth knowing

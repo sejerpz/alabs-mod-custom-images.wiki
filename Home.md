@@ -22,6 +22,12 @@ These custom images introduce several enhancements, including for example:
 - Stereo cables: a matched left/right pair is drawn as one cable for less visual clutter
 - Canvas auto-sizing and mouse-wheel zoom: the canvas grows and shrinks with its contents, and the wheel zooms
 - Multiple plugin selection: marquee-select a group of plugins, then move or delete them together
+- Display widgets: plugins draw on the device display, in the areas you choose
+- Port menu: right-click a jack to split, join or disconnect its cables, or toggle its VU meter
+- Quick help: click Help, then any element of the constructor to read what it does
+- MIDI feedback and NRPN: keep your MIDI controllers in step with the device, and bind parameters to NRPN messages
+- Send feedback: a report for the forum, with the system details already filled in
+- New pedalboard from the device: start from scratch and build it with the on-device builder
 
 ## Device support
 
@@ -55,8 +61,13 @@ firmware, today available on the Dwarf and in development for the Duo X.
 | [Canvas zoom & auto-sizing](https://github.com/sejerpz/alabs-mod-custom-images/wiki/Canvas-zoom-and-auto-sizing) | ✔ | ✔ | ✔ |
 | [Plugin CPU monitor](https://github.com/sejerpz/alabs-mod-custom-images/wiki/Plugin-CPU-monitor) | ✔ | ✔ | ✔ |
 | [Developer mode](https://github.com/sejerpz/alabs-mod-custom-images/wiki/Developer-mode-features) | ✔ | ✔ | ✔ |
+| [Port menu](https://github.com/sejerpz/alabs-mod-custom-images/wiki/Port-menu) | ✔ | ✔ | ✔ |
+| [Quick help](https://github.com/sejerpz/alabs-mod-custom-images/wiki/Quick-help) | ✔ | ✔ | ✔ |
+| [MIDI feedback & NRPN](https://github.com/sejerpz/alabs-mod-custom-images/wiki/MIDI-feedback-and-NRPN) | ✔ | ✔ | ✔ |
+| [Send feedback](https://github.com/sejerpz/alabs-mod-custom-images/wiki/Send-feedback) | ✔ | ✔ | ✔ |
 | [On device edit](https://github.com/sejerpz/alabs-mod-custom-images/wiki/On-device-pedalboard-edit) | - | in development | ✔ |
 | [System Settings](https://github.com/sejerpz/alabs-mod-custom-images/wiki/System-Settings) | - | in development | ✔ |
 | [CRASH Screen](https://github.com/sejerpz/alabs-mod-custom-images/wiki/Dwarf-controller-crash-screen) | - | in development | ✔ |
 | [Wi-Fi](https://github.com/sejerpz/alabs-mod-custom-images/wiki/WiFi) | - | in development | ✔ |
 | [Diagnostics report](https://github.com/sejerpz/alabs-mod-custom-images/wiki/Diagnostics) | - | - | ✔ |
+| [Display widgets](https://github.com/sejerpz/alabs-mod-custom-images/wiki/Display-widgets) | - | in development | in development |

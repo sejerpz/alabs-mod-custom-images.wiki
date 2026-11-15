@@ -41,13 +41,9 @@ To update the touch UI, download the zip again and install it under the same nam
 
 On desktop the dock sits at the bottom of the board. The title at the top right holds the pedalboard name, Share, and the **grid switch**.
 
-With the grid switch off, you keep the free layout of the standard interface:
+With the grid switch off, you keep the free layout of the standard interface. With the grid switch on, plugins snap to the grid and cables follow its rows. Switch it off again and the plugins go back to where they were:
 
-![Desktop, free layout](/sejerpz/alabs-mod-custom-images/wiki/images/starless-touch/desktop-free.jpg)
-
-With the grid switch on, plugins snap to the grid and cables follow its rows:
-
-![Desktop, grid layout](/sejerpz/alabs-mod-custom-images/wiki/images/starless-touch/desktop-grid.jpg)
+![Desktop, switching between the free and the grid layout](/sejerpz/alabs-mod-custom-images/wiki/images/starless-touch/desktop-grid-switch.gif)
 
 ## Tablet and smartphone
 

@@ -7,6 +7,7 @@ The goal of this project is to extend the standard firmware with additional feat
 
 These custom images introduce several enhancements, including for example:
 
+- Starless touch UI (experimental): an alternative web interface for desktop, tablet and smartphone, with a grid board, a focus view and a full screen Live view
 - TONE3000 integration: browse and download NAM captures, cabinet and reverb IRs straight into the plugin that loads them
 - Port groups support in mod-ui settings
 - A new **performance view**
@@ -46,6 +47,7 @@ firmware, today available on the Dwarf and in development for the Duo X.
 
 | Feature | MOD Duo | MOD Duo X | MOD Dwarf |
 |---|:---:|:---:|:---:|
+| [Starless touch UI (experimental)](https://github.com/sejerpz/alabs-mod-custom-images/wiki/Starless-touch-UI) | ✔ | ✔ | ✔ |
 | [Performance view](https://github.com/sejerpz/alabs-mod-custom-images/wiki/Performance-view) | ✔ | ✔ | ✔ |
 | [Snapshot parameters config](https://github.com/sejerpz/alabs-mod-custom-images/wiki/Snapshots-parameters-configuration) | ✔ | ✔ | ✔ |
 | [Port groups](https://github.com/sejerpz/alabs-mod-custom-images/wiki/Plugin-UI-port-grouping) | ✔ | ✔ | ✔ |

@@ -8,7 +8,7 @@ It is **experimental**: use it, play with it, and report what breaks. You can sw
 
 Starless touch UI has the same features as **Starless 19**: everything in that image is also in the touch UI, with a different look.
 
-![From the desktop to the smartphone: grid layout, Add Plugin, focus view](/sejerpz/alabs-mod-custom-images/wiki/images/starless-touch/tour.gif)
+![From the desktop to the tablet and the smartphone: grid layout, Add Plugin, focus view, Live in full screen](/sejerpz/alabs-mod-custom-images/wiki/images/starless-touch/tour.gif)
 
 # Design principles
 

@@ -8,7 +8,7 @@ It is **experimental**: use it, play with it, and report what breaks. You can sw
 
 Starless touch UI has the same features as **Starless 19**: everything in that image is also in the touch UI, with a different look.
 
-![Desktop, free layout](/sejerpz/alabs-mod-custom-images/wiki/images/starless-touch/desktop-free.jpg)
+![From the desktop to the smartphone: grid layout, Add Plugin, focus view](/sejerpz/alabs-mod-custom-images/wiki/images/starless-touch/tour.gif)
 
 # Design principles
 
@@ -49,10 +49,6 @@ With the grid switch off, you keep the free layout of the standard interface. Wi
 
 On a touch screen the board is always on the grid. Drag with one finger to move around the board, and pinch to zoom. The dock shows the commands that fit the screen. The rest are in **Menu**.
 
-![Tablet, edit](/sejerpz/alabs-mod-custom-images/wiki/images/starless-touch/tablet-edit.jpg)
-
-![Smartphone in landscape, edit](/sejerpz/alabs-mod-custom-images/wiki/images/starless-touch/phone-landscape-edit.jpg)
-
 **Add Plugin** opens the plugin library. Tap a plugin to add it, or long press it for its information. Then choose a free cell of the grid. New plugins are wired automatically when possible.
 
 ![Adding a plugin on a tablet](/sejerpz/alabs-mod-custom-images/wiki/images/starless-touch/add-plugin.gif)
@@ -68,17 +64,11 @@ On the grid, tap a plugin to open its **focus view**. The plugin fills the scree
 
 ![Editing parameters in the focus view](/sejerpz/alabs-mod-custom-images/wiki/images/starless-touch/focus-view-edit.gif)
 
-<img src="/sejerpz/alabs-mod-custom-images/wiki/images/starless-touch/phone-focus.png" width="300" alt="Focus view on a smartphone">
-
 ![Focus view on a tablet](/sejerpz/alabs-mod-custom-images/wiki/images/starless-touch/tablet-focus.png)
 
 # Performance view (Live)
 
 The [performance view](Performance-view) is the **Live** side of the Edit | Live switch in the dock. The carousel at the bottom lists Snapshots and the plugins of the board. Swipe it, or tap an item, to bring it up. Tap or double tap the plugin to flip between its own face and its controls.
-
-<img src="/sejerpz/alabs-mod-custom-images/wiki/images/starless-touch/phone-live.png" width="300" alt="Live on a smartphone">
-
-![Live on a tablet](/sejerpz/alabs-mod-custom-images/wiki/images/starless-touch/tablet-live.png)
 
 ## Full screen
 
@@ -91,12 +81,6 @@ The button next to the pedalboard name switches Live to **full screen**. The doc
 * To leave full screen, press the button again. On desktop you can also press **Esc**.
 
 <img src="/sejerpz/alabs-mod-custom-images/wiki/images/starless-touch/live-flip.gif" width="300" alt="Full screen: swiping the strip, flipping to the controls and scrolling them">
-
-![Full screen on a smartphone in landscape](/sejerpz/alabs-mod-custom-images/wiki/images/starless-touch/phone-landscape-fullscreen.png)
-
-<img src="/sejerpz/alabs-mod-custom-images/wiki/images/starless-touch/phone-fullscreen.png" width="300" alt="Full screen on a smartphone">
-
-![Full screen on a tablet](/sejerpz/alabs-mod-custom-images/wiki/images/starless-touch/tablet-fullscreen.png)
 
 # Feedback
 

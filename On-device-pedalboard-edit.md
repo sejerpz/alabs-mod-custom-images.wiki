@@ -1,4 +1,4 @@
-![MOD Duo: not available](https://img.shields.io/badge/MOD%20Duo-not%20available-lightgrey) ![MOD Duo X: in development](https://img.shields.io/badge/MOD%20Duo%20X-in%20development-orange) ![MOD Dwarf: available](https://img.shields.io/badge/MOD%20Dwarf-available-2ea44f)
+![MOD Duo: not available](https://img.shields.io/badge/MOD%20Duo-not%20available-lightgrey) ![MOD Duo X: available](https://img.shields.io/badge/MOD%20Duo%20X-available-2ea44f) ![MOD Dwarf: available](https://img.shields.io/badge/MOD%20Dwarf-available-2ea44f)
 
 # Use
 
@@ -14,6 +14,10 @@ To access press the **Menu Button** on the Dwarf:
 **Edit**: to enter the builder
 
 **New pedalboard**: to start a new pedalboard and build it from the device
+
+**On the MOD Duo X** the builder is in **CURRENT PEDALBOARD > EDIT PEDALBOARD** and uses both displays: the left
+one shows the pedalboard (hold ENC1 to switch between the graph and the list of plugins), the right one the plugins
+and the parameters of the selected plugin. The pictures on this page are taken on the Dwarf.
 
 ## New pedalboard
 

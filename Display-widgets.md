@@ -1,6 +1,6 @@
 # Display widgets
 
-![MOD Duo: not available](https://img.shields.io/badge/MOD%20Duo-not%20available-lightgrey) ![MOD Duo X: in development](https://img.shields.io/badge/MOD%20Duo%20X-in%20development-orange) ![MOD Dwarf: in development](https://img.shields.io/badge/MOD%20Dwarf-in%20development-orange)
+![MOD Duo: not available](https://img.shields.io/badge/MOD%20Duo-not%20available-lightgrey) ![MOD Duo X: available](https://img.shields.io/badge/MOD%20Duo%20X-available-2ea44f) ![MOD Dwarf: available](https://img.shields.io/badge/MOD%20Dwarf-available-2ea44f)
 
 The display of the device normally shows what the knobs and the footswitches are bound to. With **display
 widgets** a plugin can draw on the display too: a level meter above a knob, the state of a looper above a
@@ -150,7 +150,7 @@ plugin no longer offers, an area the device does not have.
 **Menus, overlays and the tuner** can cover a widget: when they close, the widget is drawn again.
 
 **On the MOD Duo X** the dialog shows the two displays side by side, each with its own areas and, below it, the
-controls it shows. The firmware that draws the widgets on the Duo X is still in development.
+controls it shows. The Duo X draws the widgets on both displays since Starless 19.
 
 ---
 

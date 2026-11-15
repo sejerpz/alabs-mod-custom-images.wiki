@@ -1,6 +1,6 @@
-# Welcome to the MOD Dwarf aLabs Custom Firmware Wiki
+# Welcome to the MOD aLabs Custom Firmware Wiki
 
-This wiki collects resources and notes about the **aLabs custom images** for the MOD Dwarf.  
+This wiki collects resources and notes about the **aLabs custom images** (Starless) for the MOD Dwarf, the MOD Duo X and the MOD Duo.  
 The goal of this project is to extend the standard firmware with additional features and improvements, while keeping full compatibility with the official release.  
 
 ## What’s Inside
@@ -12,7 +12,7 @@ These custom images introduce several enhancements, including for example:
 - Port groups support in mod-ui settings
 - A new **performance view**
 - More flexible **snapshot parameter control**  
-- An on-device **pedalboard builder**: add, wire, bind, remove effects and change parameters from the Dwarf without a PC
+- An on-device **pedalboard builder**: add, wire, bind, remove effects and change parameters from the Dwarf or the Duo X without a PC
 - AB Compare 
 - Pedalboard global bindings overview 
 - Presets assignment selection
@@ -38,12 +38,13 @@ At the top of every feature page, a badge for each device tells you where the fe
 | Badge | Meaning |
 |---|---|
 | ![MOD Dwarf: available](https://img.shields.io/badge/MOD%20Dwarf-available-2ea44f) | the feature is in the Starless image of the device |
-| ![MOD Duo X: in development](https://img.shields.io/badge/MOD%20Duo%20X-in%20development-orange) | the feature is being developed for the device, it is not in the image yet |
+| ![MOD Duo: in development](https://img.shields.io/badge/MOD%20Duo-in%20development-orange) | the feature is being developed for the device, it is not in the image yet |
 | ![MOD Duo: not available](https://img.shields.io/badge/MOD%20Duo-not%20available-lightgrey) | the feature is not available on the device |
 
 The features of the web interface are the same on every device. The features of the device screen
-(the on-device builder, the device settings, the crash screen, the Wi-Fi page) need the Starless controller
-firmware, today available on the Dwarf and in development for the Duo X.
+(the on-device builder, the device settings, the crash screen, the Wi-Fi page, the display widgets) need the
+Starless controller firmware, included in the images of all three devices since Starless 19. The MOD Duo does not
+have the on-device builder and the display widgets yet.
 
 | Feature | MOD Duo | MOD Duo X | MOD Dwarf |
 |---|:---:|:---:|:---:|
@@ -67,9 +68,9 @@ firmware, today available on the Dwarf and in development for the Duo X.
 | [Quick help](https://github.com/sejerpz/alabs-mod-custom-images/wiki/Quick-help) | ✔ | ✔ | ✔ |
 | [MIDI feedback & NRPN](https://github.com/sejerpz/alabs-mod-custom-images/wiki/MIDI-feedback-and-NRPN) | ✔ | ✔ | ✔ |
 | [Send feedback](https://github.com/sejerpz/alabs-mod-custom-images/wiki/Send-feedback) | ✔ | ✔ | ✔ |
-| [On device edit](https://github.com/sejerpz/alabs-mod-custom-images/wiki/On-device-pedalboard-edit) | - | in development | ✔ |
-| [System Settings](https://github.com/sejerpz/alabs-mod-custom-images/wiki/System-Settings) | - | in development | ✔ |
-| [CRASH Screen](https://github.com/sejerpz/alabs-mod-custom-images/wiki/Dwarf-controller-crash-screen) | - | in development | ✔ |
-| [Wi-Fi](https://github.com/sejerpz/alabs-mod-custom-images/wiki/WiFi) | - | in development | ✔ |
+| [On device edit](https://github.com/sejerpz/alabs-mod-custom-images/wiki/On-device-pedalboard-edit) | - | ✔ | ✔ |
+| [System Settings](https://github.com/sejerpz/alabs-mod-custom-images/wiki/System-Settings) | ✔ | ✔ | ✔ |
+| [CRASH Screen](https://github.com/sejerpz/alabs-mod-custom-images/wiki/Dwarf-controller-crash-screen) | ✔ | ✔ | ✔ |
+| [Wi-Fi](https://github.com/sejerpz/alabs-mod-custom-images/wiki/WiFi) | ✔ | ✔ | ✔ |
 | [Diagnostics report](https://github.com/sejerpz/alabs-mod-custom-images/wiki/Diagnostics) | - | - | ✔ |
-| [Display widgets](https://github.com/sejerpz/alabs-mod-custom-images/wiki/Display-widgets) | - | in development | in development |
+| [Display widgets](https://github.com/sejerpz/alabs-mod-custom-images/wiki/Display-widgets) | - | ✔ | ✔ |

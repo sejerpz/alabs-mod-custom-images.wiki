@@ -1,18 +1,20 @@
 # Wi-Fi
 
-![MOD Duo: not available](https://img.shields.io/badge/MOD%20Duo-not%20available-lightgrey) ![MOD Duo X: in development](https://img.shields.io/badge/MOD%20Duo%20X-in%20development-orange) ![MOD Dwarf: available](https://img.shields.io/badge/MOD%20Dwarf-available-2ea44f)
+![MOD Duo: available](https://img.shields.io/badge/MOD%20Duo-available-2ea44f) ![MOD Duo X: available](https://img.shields.io/badge/MOD%20Duo%20X-available-2ea44f) ![MOD Dwarf: available](https://img.shields.io/badge/MOD%20Dwarf-available-2ea44f)
 
-The MOD Dwarf has no built-in Wi-Fi, but the Starless image supports **USB Wi-Fi dongles** plugged
-into the Dwarf's USB host port. With a supported dongle (see [Compatibility](#compatibility)) the Dwarf can:
+The MOD devices have no built-in Wi-Fi, but the Starless images support **USB Wi-Fi dongles** plugged
+into the USB host port of the MOD Dwarf, the MOD Duo X and the MOD Duo. With a supported dongle (see
+[Compatibility](#compatibility)) the device can:
 
 - **join your Wi-Fi networks**, so you can open the web interface from any device on the same network
 - **become an access point**, so a phone or tablet can reach the web interface without a router,
   for example on stage or in the rehearsal room
 
-The driver and the tools are included in the image starting from Starless 18: there is nothing to install.
+The driver and the tools are included in the image starting from Starless 18 on the Dwarf, and from Starless 19
+on the Duo X and the Duo: there is nothing to install.
 Plug in the dongle and configure it from the web interface.
 
-> **Experimental.** Wi-Fi on the Dwarf is not an official MOD feature. Network traffic uses some
+> **Experimental.** Wi-Fi on the MOD devices is not an official MOD feature. Network traffic uses some
 > CPU. Test your pedalboards with Wi-Fi active before relying on it on stage.
 
 ## Settings in the web interface
@@ -73,13 +75,15 @@ The settings of the network that the Dwarf creates when the access point is on:
 
 Click **Save** to store them. They are applied the next time the access point is switched on.
 
-> The default name and password are `moddwarf` / `moddwarf`, the same on every device: change them.
+> The default name is the name of the device (`moddwarf`, `modduox` or `modduo`) and the default password is
+> `starless`, the same on every device: change them.
 
 The access point is switched on and off **from the device**, see below.
 
-## Settings on the Dwarf
+## Settings on the device
 
-On the Dwarf, open the settings menu and select **WIFI**:
+On the device, open the settings menu and select **WIFI**. The pictures below are taken on the Dwarf: the Duo X
+and the Duo have the same page, and show the Wi-Fi state in the title of the control screen.
 
 <img src="/sejerpz/alabs-mod-custom-images/wiki/images/hmi/settings-wifi.png" width="600">
 

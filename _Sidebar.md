@@ -2,8 +2,6 @@
 
 [Home](https://github.com/sejerpz/alabs-mod-custom-images/wiki)
 
-[Starless touch UI (experimental)](https://github.com/sejerpz/alabs-mod-custom-images/wiki/Starless-touch-UI)
-
 [Performance view](https://github.com/sejerpz/alabs-mod-custom-images/wiki/Performance-view)
 
 [Snapshot parameters config](https://github.com/sejerpz/alabs-mod-custom-images/wiki/Snapshots-parameters-configuration)
@@ -53,6 +51,10 @@
 [Diagnostics report](https://github.com/sejerpz/alabs-mod-custom-images/wiki/Diagnostics)
 
 [Send feedback](https://github.com/sejerpz/alabs-mod-custom-images/wiki/Send-feedback)
+
+# Starless Touch UI (experimental)
+
+[Overview](https://github.com/sejerpz/alabs-mod-custom-images/wiki/Starless-touch-UI)
 
 # Developers
 

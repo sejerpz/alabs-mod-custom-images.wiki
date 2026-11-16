@@ -4,7 +4,7 @@ A custom image is built on top of an official MOD **Open Image**. The `create-im
 
 - rebuilds the HMI (controller) firmware from source
 - builds `mod-host` and the `mod-ui` native library (`libmod_utils.so`) inside a Docker build environment
-- replaces `mod-ui`, `mod-host` and (on the Dwarf) the HMI firmware in the official image
+- replaces `mod-ui`, `mod-host`, `mod-system-control` and (on the Dwarf and the Duo X) the HMI firmware in the official image
 - adds the aLabs components: the [diagnostics report](https://github.com/sejerpz/alabs-mod-custom-images/wiki/Diagnostics)
   (Dwarf only) and the [WiFi access point](https://github.com/sejerpz/alabs-mod-custom-images/wiki/WiFi), when released for the platform
 - writes the new version information and checksums, then repacks everything as a new `.tar` image
@@ -15,9 +15,9 @@ Supported platforms:
 
 | Platform       | Device    | HMI firmware sources                          | Example base image          |
 |----------------|-----------|-----------------------------------------------|-----------------------------|
-| `moddwarf-new` | MOD Dwarf | `mod-dwarf-controller` (git submodule)        | `moddwarf-v1.13.5.3315.tar` |
-| `modduox-new`  | MOD Duo X | `mod-duox-controller` (cloned manually)       | `modduox-v1.13.5.3316.tar`  |
-| `modduo-new`   | MOD Duo   | `mod-duo-controller` (cloned manually)        | `modduo-v1.13.5.3317.tar`   |
+| `moddwarf-new` | MOD Dwarf | `mod-dwarf-controller` (git submodule)        | `moddwarf-v1.14.0.3370.tar` |
+| `modduox-new`  | MOD Duo X | `mod-duox-controller` (git submodule)         | `modduox-v1.14.0.3370.tar`  |
+| `modduo-new`   | MOD Duo   | `mod-duo-controller` (git submodule)        | `modduo-v1.14.0.3370.tar`   |
 
 ---
 
@@ -99,7 +99,7 @@ target does not include `fftw3`, so the build would stop with `fftw3.......: not
 To use another Docker image for a single build, for example one with more libraries, set `ALABS_DOCKER_IMAGE`:
 
 ```bash
-ALABS_DOCKER_IMAGE=moddwarf-new-dev-complete:latest ./create-image moddwarf-new build moddwarf-v1.13.5.3315.tar stls13
+ALABS_DOCKER_IMAGE=moddwarf-new-dev-complete:latest ./create-image moddwarf-new build images/templates/moddwarf-v1.14.0.3370.tar stls13
 ```
 
 ---
@@ -124,22 +124,19 @@ Update all submodules and dependencies:
 
 The `update` command:
 
-- updates the `mod-ui`, `mod-host`, `mod-dwarf-controller` and `alabs-mod-diagnostics-logs` submodules to the latest
-  commit of the branch set in `.gitmodules` (`starless`, `main` for `alabs-mod-diagnostics-logs`)
+- updates the `mod-ui`, `mod-host`, `mod-system-control`, `mod-dwarf-controller`, `mod-duox-controller`,
+  `mod-duo-controller` and `alabs-mod-diagnostics-logs` submodules to the latest commit of the branch set in
+  `.gitmodules` (`devel`; `main` for `alabs-mod-diagnostics-logs`)
   (`git submodule update --init --remote --recursive`) and stages the new submodule revisions with `git add`
 - clones [cc-master](https://github.com/mod-audio/cc-master) in `deps/cc-master`, if it is not already there
 
-### MOD Duo and MOD Duo X
+### MOD Duo X and MOD Duo
 
-The Duo and Duo X controller sources are not submodules. Clone them in the repository root:
+The Duo X controller is the `mod-duox-controller` submodule, branch `devel` of
+[sejerpz/mod-duox-controller](https://github.com/sejerpz/mod-duox-controller): the HMI widgets on both displays.
 
-```bash
-git clone --recursive https://github.com/mod-audio/mod-duox-controller.git
-```
-
-```bash
-git clone --recursive https://github.com/mod-audio/mod-duo-controller.git
-```
+The Duo controller is the `mod-duo-controller` submodule, branch `devel` of
+[sejerpz/mod-duo-controller](https://github.com/sejerpz/mod-duo-controller).
 
 ### API keys (optional)
 
@@ -162,7 +159,7 @@ The directory is listed in `.gitignore` and is never committed.
 
 ## 4. Download the base image
 
-Download the official Open Image for your device from the MOD website.
+Download the official Open Image for your device from the MOD website, in `images/templates` of the repository.
 Your custom image will be built on top of it.
 
 Available images:
@@ -172,10 +169,11 @@ Available images:
 Example:
 
 ```bash
-wget https://download.mod.audio/releases/open/moddwarf-v1.13.5.3315.tar
+mkdir -p images/templates
+wget -P images/templates https://download.mod.audio/releases/open/moddwarf-v1.14.0.3370.tar
 ```
 
-Keep the original file name: the base version (for example `v1.13.5.3315`) is read from the file name
+Keep the original file name: the base version (for example `v1.14.0.3370`) is read from the file name
 (`<device>-<version>.tar`) and is used to compose the version of the new image.
 
 ---
@@ -191,13 +189,13 @@ Run the script from the repository root (the current directory is used as the so
 Example:
 
 ```bash
-./create-image moddwarf-new build moddwarf-v1.13.5.3315.tar stls13
+./create-image moddwarf-new build images/templates/moddwarf-v1.14.0.3370.tar stls13
 ```
 
 Where:
 
 - **moddwarf-new** is the target platform (`moddwarf-new`, `modduox-new` or `modduo-new`)
-- **moddwarf-v1.13.5.3315.tar** is the official base image downloaded from the MOD website
+- **images/templates/moddwarf-v1.14.0.3370.tar** is the official base image downloaded from the MOD website
 - **stls13** is the name of your custom build
 
 The script prints a summary of the configuration and waits for **ENTER** before starting.
@@ -221,10 +219,13 @@ The build steps are:
    - on the Dwarf, the diagnostics report: `/usr/bin/diagnostics-logs` and its providers
    - the systemd drop-in with the feedback link, if `ALABS_FEEDBACK_URL` is set
    - the API keys from `keys/`, if present
-   - on the Dwarf, the HMI firmware (`mod-dwarf-controller.bin`) and its debug symbols (`mod-dwarf-controller.dbg`)
+   - the hardware descriptor drop-ins of the platform (`hardware-descriptor.d/<platform>/*.json`), in
+     `/etc/mod-hardware-descriptor.d/`: mod-ui merges them over the descriptor of the image (the HMI widget areas)
+   - on the Dwarf and the Duo X, the HMI firmware (`mod-dwarf-controller.bin`, `mod-duox-controller.bin`) and its
+     debug symbols (`.dbg`), in the image and in `/usr/share/mod/controller/`
 5. write the version information: `/etc/mod-release/release`, `/etc/mod-release/system`,
-   `/etc/mod-release/controller` (Dwarf only) and the `VERSIONS` file of the image
-6. repack `system.tar.xz`, regenerate `SHA1SUMS` and pack the new image
+   `/etc/mod-release/controller` (Dwarf and Duo X) and the `VERSIONS` file of the image
+6. repack `system.tar.xz`, regenerate `SHA1SUMS` and pack the new image in `images/<device>`
 
 ### How the system files are handled
 
@@ -247,18 +248,22 @@ the image either, so a missing entry shows up in the custom image before it reac
 
 When you add a file to the web interface, add it to the `data_files` of `setup.py` too.
 
-The result is created in the repository root:
+The result is created in `images/<device>` of the repository (`images/moddwarf`, `images/modduox` or
+`images/modduo`), a directory ignored by git:
 
 ```
-moddwarf-v1.13.5.3315-stls13.tar
-moddwarf-v1.13.5.3315-stls13.tar.sha1
+images/moddwarf/moddwarf-v1.14.0.3370-stls13.tar
+images/moddwarf/moddwarf-v1.14.0.3370-stls13.tar.sha1
 ```
 
-and the device reports the release `v1.13.5.3315-stls13`.
+and the device reports the release `v1.14.0.3370-stls13`.
 
 Note:
-on the **MOD Duo** and **MOD Duo X** the HMI firmware is compiled, but the image keeps the original firmware
-of the base image. Only on the **MOD Dwarf** is the custom HMI firmware installed.
+the **MOD Duo X** comes with two boards, and the update flashes the firmware of its own (`hmi-update-auto`, by
+`RESTORE_HMI_BINARY` of `/etc/mod-hardware-descriptor.env`): the RK3399 board `mod-duox-controller.bin`, the i.MX8MQ
+board `mod-duox-le-controller.bin`. The image replaces only the first: the i.MX8MQ board has no system line between
+the controller and mod-system-control, the line the HMI widgets go through, and keeps the firmware of the base image.
+On the **MOD Duo** the HMI firmware is compiled, but the image keeps the original firmware of the base image.
 
 ### Custom build name
 
@@ -277,7 +282,7 @@ See the [Versioning](https://github.com/sejerpz/alabs-mod-custom-images#versioni
 The `release` command runs `update` and then `build`, so the image is built from the latest sources:
 
 ```bash
-./create-image moddwarf-new release moddwarf-v1.13.5.3315.tar stls13
+./create-image moddwarf-new release images/templates/moddwarf-v1.14.0.3370.tar stls13
 ```
 
 The `tag` command creates an annotated tag (`aLabs release <version>`) on `mod-dwarf-controller`, `mod-ui`, `mod-host`,
@@ -296,12 +301,12 @@ A typical release flow:
 3. tag the repositories with `tag`
 4. push the tags, for example `git push origin stls13` and `git -C mod-ui push origin stls13` (the same for `mod-host`,
    `mod-dwarf-controller` and `alabs-mod-diagnostics-logs`)
-5. publish the `.tar` and `.tar.sha1` files in the [releases](https://github.com/sejerpz/alabs-mod-custom-images/releases)
+5. publish the `.tar` and `.tar.sha1` files of `images/<device>` in the [releases](https://github.com/sejerpz/alabs-mod-custom-images/releases)
 
 ---
 
 ## 7. Install the image
 
 Install the new image with the standard MOD update procedure, as described in the
-[README](https://github.com/sejerpz/alabs-mod-custom-images#how-to-install-the-mod-dwarf-alabs-image)
+[README](https://github.com/sejerpz/alabs-mod-custom-images#how-to-install-the-starless-image)
 and in the [official MOD Releases guide](https://wiki.mod.audio/wiki/Releases).

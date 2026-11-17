@@ -1,28 +1,28 @@
 ![MOD Duo: available](https://img.shields.io/badge/MOD%20Duo-available-2ea44f) ![MOD Duo X: available](https://img.shields.io/badge/MOD%20Duo%20X-available-2ea44f) ![MOD Dwarf: available](https://img.shields.io/badge/MOD%20Dwarf-available-2ea44f)
 
-# Use
+# Overview
 
 The firmware includes a builder that lets you assemble a pedalboard from the device itself:
 add effects, wire them together, assign their parameters to the knobs and footswitches, and
 remove them. Everything you do here shows up in the web UI as you do it, and the other way
 round.
 
-To access press the **Menu Button** on the Dwarf:
+- [On the MOD Dwarf](#on-the-mod-dwarf): from the **Menu Button**.
+- **On the MOD Duo X**: from **CURRENT PEDALBOARD > EDIT PEDALBOARD**. It uses both displays: the left one shows the
+  pedalboard (hold ENC1 to switch between the graph and the list of plugins), the right one the plugins and the
+  parameters of the selected plugin.
+- [On the MOD Duo](#on-the-mod-duo) (since Starless 20): from the same place as on the Duo X, with the two
+  footswitches in place of the buttons.
+
+# On the MOD Dwarf
+
+To access press the **Menu Button**:
 
 <img src="/sejerpz/alabs-mod-custom-images/wiki/images/hmi/builder-enter.png" width="600">
 
 **Edit**: to enter the builder
 
 **New pedalboard**: to start a new pedalboard and build it from the device
-
-**On the MOD Duo X** the builder is in **CURRENT PEDALBOARD > EDIT PEDALBOARD** and uses both displays: the left
-one shows the pedalboard (hold ENC1 to switch between the graph and the list of plugins), the right one the plugins
-and the parameters of the selected plugin.
-
-**On the MOD Duo** (since Starless 20) the builder is in the same place and works like on the Duo X, with the two
-footswitches in place of the buttons: see [On the MOD Duo](#on-the-mod-duo) for its controls and its screens.
-
-The pictures in the sections below are taken on the Dwarf.
 
 ## New pedalboard
 
@@ -335,19 +335,6 @@ The controls of the selected effect, three to a page, one under each encoder.
 The arrows appear only when there is a page in that direction: an effect with three controls
 or fewer fits one page and shows neither.
 
-## Notes
-
-**The builder and the web UI are the same pedalboard.** Adding an effect, pulling a cable or
-binding a parameter from the device shows in the browser straight away, with no reload. The
-same is true in reverse.
-
-**Loading a pedalboard closes the builder.** If you load another pedalboard from the browser
-while the device is in the builder, the device leaves it and returns to normal mode: the
-board it was showing no longer exists.
-
-**The builder does not save on its own.** As in the web UI, changes stay in the pedalboard in
-memory until you save it.
-
 # On the MOD Duo
 
 Since **Starless 20** the MOD Duo has the builder too. It works like the one of the Duo X: the left display shows
@@ -468,3 +455,16 @@ unsaved changes are lost. Choose **YES** with the right knob and click it: the e
 builder opens on it.
 
 <img src="/sejerpz/alabs-mod-custom-images/wiki/images/hmi/duo-builder-new-pedalboard.png" width="800">
+
+# Notes
+
+**The builder and the web UI are the same pedalboard.** Adding an effect, pulling a cable or
+binding a parameter from the device shows in the browser straight away, with no reload. The
+same is true in reverse.
+
+**Loading a pedalboard closes the builder.** If you load another pedalboard from the browser
+while the device is in the builder, the device leaves it and returns to normal mode: the
+board it was showing no longer exists.
+
+**The builder does not save on its own.** As in the web UI, changes stay in the pedalboard in
+memory until you save it.

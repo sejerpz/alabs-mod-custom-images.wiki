@@ -9,6 +9,8 @@
 [Port groups](https://github.com/sejerpz/alabs-mod-custom-images/wiki/Plugin-UI-port-grouping)
 
 [On device edit](https://github.com/sejerpz/alabs-mod-custom-images/wiki/On-device-pedalboard-edit)
+  - [MOD Dwarf](https://github.com/sejerpz/alabs-mod-custom-images/wiki/On-device-pedalboard-edit#on-the-mod-dwarf)
+  - [MOD Duo](https://github.com/sejerpz/alabs-mod-custom-images/wiki/On-device-pedalboard-edit#on-the-mod-duo)
 
 [AB Compare](https://github.com/sejerpz/alabs-mod-custom-images/wiki/AB-Compare-for-Pedalboard-Parameter-Tweaking)
 

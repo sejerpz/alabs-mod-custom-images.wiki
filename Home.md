@@ -12,7 +12,7 @@ These custom images introduce several enhancements, including for example:
 - Port groups support in mod-ui settings
 - A new **performance view**
 - More flexible **snapshot parameter control**  
-- An on-device **pedalboard builder**: add, wire, bind, remove effects and change parameters from the Dwarf or the Duo X without a PC
+- An on-device **pedalboard builder**: add, wire, bind, remove effects and change parameters from the Dwarf, the Duo X or the Duo without a PC
 - AB Compare 
 - Pedalboard global bindings overview 
 - Presets assignment selection
@@ -43,8 +43,8 @@ At the top of every feature page, a badge for each device tells you where the fe
 
 The features of the web interface are the same on every device. The features of the device screen
 (the on-device builder, the device settings, the crash screen, the Wi-Fi page, the display widgets) need the
-Starless controller firmware, included in the images of all three devices since Starless 19. The MOD Duo does not
-have the on-device builder and the display widgets yet.
+Starless controller firmware, included in the images of all three devices since Starless 19. The MOD Duo has the
+on-device builder since Starless 20, and does not have the display widgets yet.
 
 | Feature | MOD Duo | MOD Duo X | MOD Dwarf |
 |---|:---:|:---:|:---:|
@@ -68,7 +68,7 @@ have the on-device builder and the display widgets yet.
 | [Quick help](https://github.com/sejerpz/alabs-mod-custom-images/wiki/Quick-help) | ✔ | ✔ | ✔ |
 | [MIDI feedback & NRPN](https://github.com/sejerpz/alabs-mod-custom-images/wiki/MIDI-feedback-and-NRPN) | ✔ | ✔ | ✔ |
 | [Send feedback](https://github.com/sejerpz/alabs-mod-custom-images/wiki/Send-feedback) | ✔ | ✔ | ✔ |
-| [On device edit](https://github.com/sejerpz/alabs-mod-custom-images/wiki/On-device-pedalboard-edit) | - | ✔ | ✔ |
+| [On device edit](https://github.com/sejerpz/alabs-mod-custom-images/wiki/On-device-pedalboard-edit) | ✔ | ✔ | ✔ |
 | [System Settings](https://github.com/sejerpz/alabs-mod-custom-images/wiki/System-Settings) | ✔ | ✔ | ✔ |
 | [CRASH Screen](https://github.com/sejerpz/alabs-mod-custom-images/wiki/Dwarf-controller-crash-screen) | ✔ | ✔ | ✔ |
 | [Wi-Fi](https://github.com/sejerpz/alabs-mod-custom-images/wiki/WiFi) | ✔ | ✔ | ✔ |

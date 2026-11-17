@@ -11,7 +11,7 @@ Choose your device:
 
 | [<img src="/sejerpz/alabs-mod-custom-images/wiki/images/devices/mod-dwarf.png" height="120">](https://github.com/sejerpz/alabs-mod-custom-images/wiki/On-device-pedalboard-edit-MOD-Dwarf) | [<img src="/sejerpz/alabs-mod-custom-images/wiki/images/devices/mod-duox.png" height="120">](https://github.com/sejerpz/alabs-mod-custom-images/wiki/On-device-pedalboard-edit-MOD-Duo-X) | [<img src="/sejerpz/alabs-mod-custom-images/wiki/images/devices/mod-duo.png" height="120">](https://github.com/sejerpz/alabs-mod-custom-images/wiki/On-device-pedalboard-edit-MOD-Duo) |
 |:---:|:---:|:---:|
-| [**MOD Dwarf**](https://github.com/sejerpz/alabs-mod-custom-images/wiki/On-device-pedalboard-edit-MOD-Dwarf) | [**MOD Duo X**](https://github.com/sejerpz/alabs-mod-custom-images/wiki/On-device-pedalboard-edit-MOD-Duo-X) (coming soon) | [**MOD Duo**](https://github.com/sejerpz/alabs-mod-custom-images/wiki/On-device-pedalboard-edit-MOD-Duo) (since Starless 20) |
+| [**MOD Dwarf**](https://github.com/sejerpz/alabs-mod-custom-images/wiki/On-device-pedalboard-edit-MOD-Dwarf) | [**MOD Duo X**](https://github.com/sejerpz/alabs-mod-custom-images/wiki/On-device-pedalboard-edit-MOD-Duo-X) | [**MOD Duo**](https://github.com/sejerpz/alabs-mod-custom-images/wiki/On-device-pedalboard-edit-MOD-Duo) (since Starless 20) |
 
 # Notes
 

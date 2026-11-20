@@ -60,11 +60,7 @@ on-device builder since Starless 20, and does not have the display widgets yet.
 | [MIDI feedback & NRPN](https://github.com/sejerpz/alabs-mod-custom-images/wiki/MIDI-feedback-and-NRPN) | ✔ | ✔ | ✔ |
 | [TONE3000 integration](https://github.com/sejerpz/alabs-mod-custom-images/wiki/Tone3000-integration) | ✔ | ✔ | ✔ |
 | [Plugin file browser](https://github.com/sejerpz/alabs-mod-custom-images/wiki/Plugin-file-browser) | ✔ | ✔ | ✔ |
-| [Cable teleporting](https://github.com/sejerpz/alabs-mod-custom-images/wiki/Cable-teleporting) | ✔ | ✔ | ✔ |
-| [Stereo cables](https://github.com/sejerpz/alabs-mod-custom-images/wiki/Stereo-cables) | ✔ | ✔ | ✔ |
-| [Multiple plugin selection](https://github.com/sejerpz/alabs-mod-custom-images/wiki/Multiple-plugin-selection) | ✔ | ✔ | ✔ |
-| [Canvas zoom & auto-sizing](https://github.com/sejerpz/alabs-mod-custom-images/wiki/Canvas-zoom-and-auto-sizing) | ✔ | ✔ | ✔ |
-| [Port menu](https://github.com/sejerpz/alabs-mod-custom-images/wiki/Port-menu) | ✔ | ✔ | ✔ |
+| [Pedalboard editor improvements](https://github.com/sejerpz/alabs-mod-custom-images/wiki/Pedalboard-editor-improvements) | ✔ | ✔ | ✔ |
 | [Quick help](https://github.com/sejerpz/alabs-mod-custom-images/wiki/Quick-help) | ✔ | ✔ | ✔ |
 | [Wi-Fi](https://github.com/sejerpz/alabs-mod-custom-images/wiki/WiFi) | ✔ | ✔ | ✔ |
 | [Diagnostics report](https://github.com/sejerpz/alabs-mod-custom-images/wiki/Diagnostics) | - | - | ✔ |

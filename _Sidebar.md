@@ -26,15 +26,12 @@
 
 [Plugin file browser](https://github.com/sejerpz/alabs-mod-custom-images/wiki/Plugin-file-browser)
 
-[Cable teleporting](https://github.com/sejerpz/alabs-mod-custom-images/wiki/Cable-teleporting)
-
-[Stereo cables](https://github.com/sejerpz/alabs-mod-custom-images/wiki/Stereo-cables)
-
-[Multiple plugin selection](https://github.com/sejerpz/alabs-mod-custom-images/wiki/Multiple-plugin-selection)
-
-[Canvas zoom & auto-sizing](https://github.com/sejerpz/alabs-mod-custom-images/wiki/Canvas-zoom-and-auto-sizing)
-
-[Port menu](https://github.com/sejerpz/alabs-mod-custom-images/wiki/Port-menu)
+[Pedalboard editor improvements](https://github.com/sejerpz/alabs-mod-custom-images/wiki/Pedalboard-editor-improvements)
+  - [Canvas zoom & auto-sizing](https://github.com/sejerpz/alabs-mod-custom-images/wiki/Pedalboard-editor-improvements#canvas-zoom-and-auto-sizing)
+  - [Multiple plugin selection](https://github.com/sejerpz/alabs-mod-custom-images/wiki/Pedalboard-editor-improvements#multiple-plugin-selection)
+  - [Stereo cables](https://github.com/sejerpz/alabs-mod-custom-images/wiki/Pedalboard-editor-improvements#stereo-cables)
+  - [Cable teleporting](https://github.com/sejerpz/alabs-mod-custom-images/wiki/Pedalboard-editor-improvements#cable-teleporting)
+  - [Port menu](https://github.com/sejerpz/alabs-mod-custom-images/wiki/Pedalboard-editor-improvements#port-menu)
 
 [Quick help](https://github.com/sejerpz/alabs-mod-custom-images/wiki/Quick-help)
 

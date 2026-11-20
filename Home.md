@@ -54,23 +54,23 @@ on-device builder since Starless 20, and does not have the display widgets yet.
 | [Port groups](https://github.com/sejerpz/alabs-mod-custom-images/wiki/Plugin-UI-port-grouping) | ✔ | ✔ | ✔ |
 | [AB Compare](https://github.com/sejerpz/alabs-mod-custom-images/wiki/AB-Compare-for-Pedalboard-Parameter-Tweaking) | ✔ | ✔ | ✔ |
 | [Per effect output level monitor](https://github.com/sejerpz/alabs-mod-custom-images/wiki/Per-Effect-Ouput-Level-Monitor) | ✔ | ✔ | ✔ |
+| [Plugin CPU monitor](https://github.com/sejerpz/alabs-mod-custom-images/wiki/Plugin-CPU-monitor) | ✔ | ✔ | ✔ |
 | [Bindings overview](https://github.com/sejerpz/alabs-mod-custom-images/wiki/Bindings-overview) | ✔ | ✔ | ✔ |
 | [Presets binding assign](https://github.com/sejerpz/alabs-mod-custom-images/wiki/Presets-bindings-selection) | ✔ | ✔ | ✔ |
+| [MIDI feedback & NRPN](https://github.com/sejerpz/alabs-mod-custom-images/wiki/MIDI-feedback-and-NRPN) | ✔ | ✔ | ✔ |
 | [TONE3000 integration](https://github.com/sejerpz/alabs-mod-custom-images/wiki/Tone3000-integration) | ✔ | ✔ | ✔ |
 | [Plugin file browser](https://github.com/sejerpz/alabs-mod-custom-images/wiki/Plugin-file-browser) | ✔ | ✔ | ✔ |
 | [Cable teleporting](https://github.com/sejerpz/alabs-mod-custom-images/wiki/Cable-teleporting) | ✔ | ✔ | ✔ |
 | [Stereo cables](https://github.com/sejerpz/alabs-mod-custom-images/wiki/Stereo-cables) | ✔ | ✔ | ✔ |
 | [Multiple plugin selection](https://github.com/sejerpz/alabs-mod-custom-images/wiki/Multiple-plugin-selection) | ✔ | ✔ | ✔ |
 | [Canvas zoom & auto-sizing](https://github.com/sejerpz/alabs-mod-custom-images/wiki/Canvas-zoom-and-auto-sizing) | ✔ | ✔ | ✔ |
-| [Plugin CPU monitor](https://github.com/sejerpz/alabs-mod-custom-images/wiki/Plugin-CPU-monitor) | ✔ | ✔ | ✔ |
-| [Developer mode](https://github.com/sejerpz/alabs-mod-custom-images/wiki/Developer-mode-features) | ✔ | ✔ | ✔ |
 | [Port menu](https://github.com/sejerpz/alabs-mod-custom-images/wiki/Port-menu) | ✔ | ✔ | ✔ |
 | [Quick help](https://github.com/sejerpz/alabs-mod-custom-images/wiki/Quick-help) | ✔ | ✔ | ✔ |
-| [MIDI feedback & NRPN](https://github.com/sejerpz/alabs-mod-custom-images/wiki/MIDI-feedback-and-NRPN) | ✔ | ✔ | ✔ |
+| [Wi-Fi](https://github.com/sejerpz/alabs-mod-custom-images/wiki/WiFi) | ✔ | ✔ | ✔ |
+| [Diagnostics report](https://github.com/sejerpz/alabs-mod-custom-images/wiki/Diagnostics) | - | - | ✔ |
+| [Developer mode](https://github.com/sejerpz/alabs-mod-custom-images/wiki/Developer-mode-features) | ✔ | ✔ | ✔ |
 | [Send feedback](https://github.com/sejerpz/alabs-mod-custom-images/wiki/Send-feedback) | ✔ | ✔ | ✔ |
 | [On device edit](https://github.com/sejerpz/alabs-mod-custom-images/wiki/On-device-pedalboard-edit) | ✔ | ✔ | ✔ |
 | [System Settings](https://github.com/sejerpz/alabs-mod-custom-images/wiki/System-Settings) | ✔ | ✔ | ✔ |
-| [CRASH Screen](https://github.com/sejerpz/alabs-mod-custom-images/wiki/Dwarf-controller-crash-screen) | ✔ | ✔ | ✔ |
-| [Wi-Fi](https://github.com/sejerpz/alabs-mod-custom-images/wiki/WiFi) | ✔ | ✔ | ✔ |
-| [Diagnostics report](https://github.com/sejerpz/alabs-mod-custom-images/wiki/Diagnostics) | - | - | ✔ |
 | [Display widgets](https://github.com/sejerpz/alabs-mod-custom-images/wiki/Display-widgets) | - | ✔ | ✔ |
+| [CRASH Screen](https://github.com/sejerpz/alabs-mod-custom-images/wiki/Dwarf-controller-crash-screen) | ✔ | ✔ | ✔ |

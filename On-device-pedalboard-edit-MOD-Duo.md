@@ -26,6 +26,9 @@ pressed with the footswitches:
 
 Where a label is missing, the footswitch does nothing on that page.
 
+Outside the builder, holding a footswitch opens the
+[footswitch browser](https://github.com/sejerpz/alabs-mod-custom-images/wiki/Footswitch-browser) instead.
+
 # Controls
 
 The left knob is **knob 1**, the right knob **knob 2**. A **click** is a short press of the knob, a **hold** a long one.

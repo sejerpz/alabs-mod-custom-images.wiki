@@ -29,6 +29,7 @@ These custom images introduce several enhancements, including for example:
 - MIDI feedback and NRPN: keep your MIDI controllers in step with the device, and bind parameters to NRPN messages
 - Send feedback: a report for the forum, with the system details already filled in
 - New pedalboard from the device: start from scratch and build it with the on-device builder
+- Footswitch browser (MOD Duo): hold a footswitch to change pedalboard, snapshot or bank with your feet
 
 ## Device support
 
@@ -42,9 +43,10 @@ At the top of every feature page, a badge for each device tells you where the fe
 | ![MOD Duo: not available](https://img.shields.io/badge/MOD%20Duo-not%20available-lightgrey) | the feature is not available on the device |
 
 The features of the web interface are the same on every device. The features of the device screen
-(the on-device builder, the device settings, the crash screen, the Wi-Fi page, the display widgets) need the
+(the on-device builder, the device settings, the crash screen, the Wi-Fi page, the display widgets, the footswitch
+browser) need the
 Starless controller firmware, included in the images of all three devices since Starless 19. The MOD Duo has the
-on-device builder since Starless 20, and does not have the display widgets yet.
+on-device builder, the display widgets and the footswitch browser since Starless 20.
 
 | Feature | MOD Duo | MOD Duo X | MOD Dwarf |
 |---|:---:|:---:|:---:|
@@ -68,5 +70,6 @@ on-device builder since Starless 20, and does not have the display widgets yet.
 | [Send feedback](https://github.com/sejerpz/alabs-mod-custom-images/wiki/Send-feedback) | ✔ | ✔ | ✔ |
 | [On device edit](https://github.com/sejerpz/alabs-mod-custom-images/wiki/On-device-pedalboard-edit) | ✔ | ✔ | ✔ |
 | [System Settings](https://github.com/sejerpz/alabs-mod-custom-images/wiki/System-Settings) | ✔ | ✔ | ✔ |
-| [Display widgets](https://github.com/sejerpz/alabs-mod-custom-images/wiki/Display-widgets) | - | ✔ | ✔ |
+| [Display widgets](https://github.com/sejerpz/alabs-mod-custom-images/wiki/Display-widgets) | ✔ | ✔ | ✔ |
+| [Footswitch browser](https://github.com/sejerpz/alabs-mod-custom-images/wiki/Footswitch-browser) | ✔ | - | - |
 | [CRASH Screen](https://github.com/sejerpz/alabs-mod-custom-images/wiki/Dwarf-controller-crash-screen) | ✔ | ✔ | ✔ |

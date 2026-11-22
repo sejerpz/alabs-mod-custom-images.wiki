@@ -58,6 +58,8 @@
 
 [Display widgets](https://github.com/sejerpz/alabs-mod-custom-images/wiki/Display-widgets)
 
+[Footswitch browser](https://github.com/sejerpz/alabs-mod-custom-images/wiki/Footswitch-browser)
+
 [CRASH Screen](https://github.com/sejerpz/alabs-mod-custom-images/wiki/Dwarf-controller-crash-screen)
 
 # Developers

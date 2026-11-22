@@ -1,6 +1,6 @@
 # Display widgets
 
-![MOD Duo: not available](https://img.shields.io/badge/MOD%20Duo-not%20available-lightgrey) ![MOD Duo X: available](https://img.shields.io/badge/MOD%20Duo%20X-available-2ea44f) ![MOD Dwarf: available](https://img.shields.io/badge/MOD%20Dwarf-available-2ea44f)
+![MOD Duo: available](https://img.shields.io/badge/MOD%20Duo-available-2ea44f) ![MOD Duo X: available](https://img.shields.io/badge/MOD%20Duo%20X-available-2ea44f) ![MOD Dwarf: available](https://img.shields.io/badge/MOD%20Dwarf-available-2ea44f)
 
 The display of the device normally shows what the knobs and the footswitches are bound to. With **display
 widgets** a plugin can draw on the display too: a level meter above a knob, the state of a looper above a
@@ -29,6 +29,17 @@ Every widget says how much room it needs. It is offered only in the **areas** of
 | Full screen | 128 × 64 |
 
 The footers do not change with the subpage: a widget placed on a footer is shown on every subpage of its page.
+
+The MOD Duo has two displays, one per knob and footswitch. Each one has the same areas:
+
+| Area on the Duo (each display) | Size (pixels) |
+|---|---|
+| Knob, left half or right half | 64 × 40 |
+| Knob, whole width | 128 × 40 |
+| Footswitch, at the bottom | 128 × 14 |
+| Full screen | 128 × 64 |
+
+A widget on one half of the knob area leaves the other half to the knob, which is drawn small beside it.
 
 Some widgets also **suggest ports** to bind: a widget that draws "STOP ALL" would like its *Stop* port on a
 footswitch. When you place the widget, the dialog offers these bindings, and you can change or refuse them.
@@ -149,8 +160,9 @@ plugin no longer offers, an area the device does not have.
 
 **Menus, overlays and the tuner** can cover a widget: when they close, the widget is drawn again.
 
-**On the MOD Duo X** the dialog shows the two displays side by side, each with its own areas and, below it, the
-controls it shows. The Duo X draws the widgets on both displays since Starless 19.
+**On the MOD Duo X and the MOD Duo** the dialog shows the two displays side by side, each with its own areas and,
+below it, the controls it shows. The Duo X draws the widgets on both displays since Starless 19, the Duo since
+Starless 20.
 
 ---
 

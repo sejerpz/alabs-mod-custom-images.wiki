@@ -43,6 +43,7 @@ you paste it.
 | Services | state of the MOD services (`jack2`, `mod-ui`, `mod-system-control`, `controlchaind`, `dnsmasq`, `avahi-daemon`), failed units and pending jobs |
 | Audio | JACK buffer size and sample rate (configured and running), sync mode, DSP load, the `jackd` command line and its internal clients, what the sound card really opened, the realtime threads, xruns logged, the kernel audio messages and the last lines of the `jack2` (with `mod-host`) and `mod-ui` logs |
 | USB | connected USB devices, with the driver used by each interface |
+| MIDI | MIDI mode (aggregated or separated), the DIN port (`ttymidi`), the USB MIDI devices seen by ALSA, every MIDI port of JACK with its device name and connections (plugin ports only when connected), the MIDI options (feedback, feedback sync, NRPN) and the MIDI lines of the `jack2` log |
 | WiFi | Wi-Fi adapter, driver, access point state, kernel and service logs (see [Wi-Fi](https://github.com/sejerpz/alabs-mod-custom-images/wiki/WiFi)) |
 
 Other components of the image can add their own sections: they show up in the list automatically.

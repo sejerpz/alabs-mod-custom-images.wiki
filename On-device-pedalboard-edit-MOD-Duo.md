@@ -27,7 +27,7 @@ pressed with the footswitches:
 Where a label is missing, the footswitch does nothing on that page.
 
 Outside the builder, holding a footswitch opens the
-[footswitch browser](https://github.com/sejerpz/alabs-mod-custom-images/wiki/Footswitch-browser) instead.
+[footswitch tone browser](https://github.com/sejerpz/alabs-mod-custom-images/wiki/Footswitch-tone-browser) instead.
 
 # Controls
 

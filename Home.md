@@ -29,7 +29,7 @@ These custom images introduce several enhancements, including for example:
 - MIDI feedback and NRPN: keep your MIDI controllers in step with the device, and bind parameters to NRPN messages
 - Send feedback: a report for the forum, with the system details already filled in
 - New pedalboard from the device: start from scratch and build it with the on-device builder
-- Footswitch browser (MOD Duo): hold a footswitch to change pedalboard, snapshot or bank with your feet
+- Footswitch tone browser (MOD Duo): hold a footswitch to change pedalboard, snapshot or bank with your feet
 
 ## Device support
 
@@ -47,7 +47,7 @@ The features of the web interface are the same on every device. The features of 
 (the on-device builder, the device settings, the crash screen, the Wi-Fi page, the display widgets, the footswitch
 browser) need the
 Starless controller firmware, included in the images of all three devices since Starless 19. The MOD Duo has the
-on-device builder, the display widgets and the footswitch browser since Starless 20.
+on-device builder, the display widgets and the footswitch tone browser since Starless 20.
 
 | Feature | MOD Duo | MOD Duo X | MOD Dwarf |
 |---|:---:|:---:|:---:|
@@ -57,7 +57,7 @@ on-device builder, the display widgets and the footswitch browser since Starless
 | [Developer mode](https://github.com/sejerpz/alabs-mod-custom-images/wiki/Developer-mode-features) | ✔ | ✔ | ✔ |
 | [Diagnostics report](https://github.com/sejerpz/alabs-mod-custom-images/wiki/Diagnostics) | - | - | ✔ |
 | [Display widgets](https://github.com/sejerpz/alabs-mod-custom-images/wiki/Display-widgets) | ✔ | ✔ | ✔ |
-| [Footswitch browser](https://github.com/sejerpz/alabs-mod-custom-images/wiki/Footswitch-browser) | ✔ | standard | standard |
+| [Footswitch tone browser](https://github.com/sejerpz/alabs-mod-custom-images/wiki/Footswitch-tone-browser) | ✔ | standard | standard |
 | [MIDI feedback & NRPN](https://github.com/sejerpz/alabs-mod-custom-images/wiki/MIDI-feedback-and-NRPN) | ✔ | ✔ | ✔ |
 | [On device edit](https://github.com/sejerpz/alabs-mod-custom-images/wiki/On-device-pedalboard-edit) | ✔ | ✔ | ✔ |
 | [Pedalboard editor improvements](https://github.com/sejerpz/alabs-mod-custom-images/wiki/Pedalboard-editor-improvements) | ✔ | ✔ | ✔ |

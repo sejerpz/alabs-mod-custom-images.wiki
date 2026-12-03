@@ -41,6 +41,7 @@ At the top of every feature page, a badge for each device tells you where the fe
 | ![MOD Dwarf: available](https://img.shields.io/badge/MOD%20Dwarf-available-2ea44f) | the feature is in the Starless image of the device |
 | ![MOD Duo: in development](https://img.shields.io/badge/MOD%20Duo-in%20development-orange) | the feature is being developed for the device, it is not in the image yet |
 | ![MOD Duo: not available](https://img.shields.io/badge/MOD%20Duo-not%20available-lightgrey) | the feature is not available on the device |
+| ![MOD Dwarf: in standard firmware](https://img.shields.io/badge/MOD%20Dwarf-in%20standard%20firmware-blueviolet) | the device has the feature in the standard MOD firmware: Starless does not add it (`standard` in the table below) |
 
 The features of the web interface are the same on every device. The features of the device screen
 (the on-device builder, the device settings, the crash screen, the Wi-Fi page, the display widgets, the footswitch
@@ -50,26 +51,26 @@ on-device builder, the display widgets and the footswitch browser since Starless
 
 | Feature | MOD Duo | MOD Duo X | MOD Dwarf |
 |---|:---:|:---:|:---:|
-| [Starless touch UI (experimental)](https://github.com/sejerpz/alabs-mod-custom-images/wiki/Starless-touch-UI) | ✔ | ✔ | ✔ |
-| [Performance view](https://github.com/sejerpz/alabs-mod-custom-images/wiki/Performance-view) | ✔ | ✔ | ✔ |
-| [Snapshot parameters config](https://github.com/sejerpz/alabs-mod-custom-images/wiki/Snapshots-parameters-configuration) | ✔ | ✔ | ✔ |
-| [Port groups](https://github.com/sejerpz/alabs-mod-custom-images/wiki/Plugin-UI-port-grouping) | ✔ | ✔ | ✔ |
 | [AB Compare](https://github.com/sejerpz/alabs-mod-custom-images/wiki/AB-Compare-for-Pedalboard-Parameter-Tweaking) | ✔ | ✔ | ✔ |
-| [Per effect output level monitor](https://github.com/sejerpz/alabs-mod-custom-images/wiki/Per-Effect-Ouput-Level-Monitor) | ✔ | ✔ | ✔ |
-| [Plugin CPU monitor](https://github.com/sejerpz/alabs-mod-custom-images/wiki/Plugin-CPU-monitor) | ✔ | ✔ | ✔ |
 | [Bindings overview](https://github.com/sejerpz/alabs-mod-custom-images/wiki/Bindings-overview) | ✔ | ✔ | ✔ |
-| [Presets binding assign](https://github.com/sejerpz/alabs-mod-custom-images/wiki/Presets-bindings-selection) | ✔ | ✔ | ✔ |
-| [MIDI feedback & NRPN](https://github.com/sejerpz/alabs-mod-custom-images/wiki/MIDI-feedback-and-NRPN) | ✔ | ✔ | ✔ |
-| [TONE3000 integration](https://github.com/sejerpz/alabs-mod-custom-images/wiki/Tone3000-integration) | ✔ | ✔ | ✔ |
-| [Plugin file browser](https://github.com/sejerpz/alabs-mod-custom-images/wiki/Plugin-file-browser) | ✔ | ✔ | ✔ |
-| [Pedalboard editor improvements](https://github.com/sejerpz/alabs-mod-custom-images/wiki/Pedalboard-editor-improvements) | ✔ | ✔ | ✔ |
-| [Quick help](https://github.com/sejerpz/alabs-mod-custom-images/wiki/Quick-help) | ✔ | ✔ | ✔ |
-| [Wi-Fi](https://github.com/sejerpz/alabs-mod-custom-images/wiki/WiFi) | ✔ | ✔ | ✔ |
-| [Diagnostics report](https://github.com/sejerpz/alabs-mod-custom-images/wiki/Diagnostics) | - | - | ✔ |
-| [Developer mode](https://github.com/sejerpz/alabs-mod-custom-images/wiki/Developer-mode-features) | ✔ | ✔ | ✔ |
-| [Send feedback](https://github.com/sejerpz/alabs-mod-custom-images/wiki/Send-feedback) | ✔ | ✔ | ✔ |
-| [On device edit](https://github.com/sejerpz/alabs-mod-custom-images/wiki/On-device-pedalboard-edit) | ✔ | ✔ | ✔ |
-| [System Settings](https://github.com/sejerpz/alabs-mod-custom-images/wiki/System-Settings) | ✔ | ✔ | ✔ |
-| [Display widgets](https://github.com/sejerpz/alabs-mod-custom-images/wiki/Display-widgets) | ✔ | ✔ | ✔ |
-| [Footswitch browser](https://github.com/sejerpz/alabs-mod-custom-images/wiki/Footswitch-browser) | ✔ | - | - |
 | [CRASH Screen](https://github.com/sejerpz/alabs-mod-custom-images/wiki/Dwarf-controller-crash-screen) | ✔ | ✔ | ✔ |
+| [Developer mode](https://github.com/sejerpz/alabs-mod-custom-images/wiki/Developer-mode-features) | ✔ | ✔ | ✔ |
+| [Diagnostics report](https://github.com/sejerpz/alabs-mod-custom-images/wiki/Diagnostics) | - | - | ✔ |
+| [Display widgets](https://github.com/sejerpz/alabs-mod-custom-images/wiki/Display-widgets) | ✔ | ✔ | ✔ |
+| [Footswitch browser](https://github.com/sejerpz/alabs-mod-custom-images/wiki/Footswitch-browser) | ✔ | standard | standard |
+| [MIDI feedback & NRPN](https://github.com/sejerpz/alabs-mod-custom-images/wiki/MIDI-feedback-and-NRPN) | ✔ | ✔ | ✔ |
+| [On device edit](https://github.com/sejerpz/alabs-mod-custom-images/wiki/On-device-pedalboard-edit) | ✔ | ✔ | ✔ |
+| [Pedalboard editor improvements](https://github.com/sejerpz/alabs-mod-custom-images/wiki/Pedalboard-editor-improvements) | ✔ | ✔ | ✔ |
+| [Per effect output level monitor](https://github.com/sejerpz/alabs-mod-custom-images/wiki/Per-Effect-Ouput-Level-Monitor) | ✔ | ✔ | ✔ |
+| [Performance view](https://github.com/sejerpz/alabs-mod-custom-images/wiki/Performance-view) | ✔ | ✔ | ✔ |
+| [Plugin CPU monitor](https://github.com/sejerpz/alabs-mod-custom-images/wiki/Plugin-CPU-monitor) | ✔ | ✔ | ✔ |
+| [Plugin file browser](https://github.com/sejerpz/alabs-mod-custom-images/wiki/Plugin-file-browser) | ✔ | ✔ | ✔ |
+| [Port groups](https://github.com/sejerpz/alabs-mod-custom-images/wiki/Plugin-UI-port-grouping) | ✔ | ✔ | ✔ |
+| [Presets binding assign](https://github.com/sejerpz/alabs-mod-custom-images/wiki/Presets-bindings-selection) | ✔ | ✔ | ✔ |
+| [Quick help](https://github.com/sejerpz/alabs-mod-custom-images/wiki/Quick-help) | ✔ | ✔ | ✔ |
+| [Send feedback](https://github.com/sejerpz/alabs-mod-custom-images/wiki/Send-feedback) | ✔ | ✔ | ✔ |
+| [Snapshot parameters config](https://github.com/sejerpz/alabs-mod-custom-images/wiki/Snapshots-parameters-configuration) | ✔ | ✔ | ✔ |
+| [Starless touch UI (experimental)](https://github.com/sejerpz/alabs-mod-custom-images/wiki/Starless-touch-UI) | ✔ | ✔ | ✔ |
+| [System Settings](https://github.com/sejerpz/alabs-mod-custom-images/wiki/System-Settings) | ✔ | ✔ | ✔ |
+| [TONE3000 integration](https://github.com/sejerpz/alabs-mod-custom-images/wiki/Tone3000-integration) | ✔ | ✔ | ✔ |
+| [Wi-Fi](https://github.com/sejerpz/alabs-mod-custom-images/wiki/WiFi) | ✔ | ✔ | ✔ |

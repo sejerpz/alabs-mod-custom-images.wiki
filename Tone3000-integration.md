@@ -100,6 +100,10 @@ The files downloaded from TONE3000 are easy to tell apart from your own:
 * on the right, the **T3K mark**;
 * the tooltip says it too: `Cab · IR · T3K: Starless 1x12 Greenback.wav`.
 
+> **Tones downloaded with Starless 19 or earlier** don't get the gear icon and the tone
+> details: their metadata lacks what these need. Download them again from TONE3000 to get
+> them.
+
 A tone with several models keeps the folder icon, since that is what you open, and has the
 T3K mark too.
 

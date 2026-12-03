@@ -95,8 +95,18 @@ or deleted from the file manager as usual.
 
 The files downloaded from TONE3000 are easy to tell apart from your own:
 
-* in place of the file icon, the **gear type** of the tone: amp, amp + cab, pedal,
-  outboard, cab, space;
+* in place of the file icon, the **gear type** of the tone:
+
+  | Icon | Gear type |
+  |:---:|---|
+  | <img src="/sejerpz/alabs-mod-custom-images/wiki/images/t3k/gear/amp.png" height="20"> | amp |
+  | <img src="/sejerpz/alabs-mod-custom-images/wiki/images/t3k/gear/amp-cab.png" height="20"> | amp + cab |
+  | <img src="/sejerpz/alabs-mod-custom-images/wiki/images/t3k/gear/pedal.png" height="20"> | pedal |
+  | <img src="/sejerpz/alabs-mod-custom-images/wiki/images/t3k/gear/cab.png" height="20"> | cab (IR) |
+  | <img src="/sejerpz/alabs-mod-custom-images/wiki/images/t3k/gear/outboard.png" height="20"> | outboard |
+  | <img src="/sejerpz/alabs-mod-custom-images/wiki/images/t3k/gear/space.png" height="20"> | space |
+  | <img src="/sejerpz/alabs-mod-custom-images/wiki/images/t3k/gear/experimental.png" height="20"> | experimental |
+
 * on the right, the **T3K mark**;
 * the tooltip says it too: `Cab · IR · T3K: Starless 1x12 Greenback.wav`.
 

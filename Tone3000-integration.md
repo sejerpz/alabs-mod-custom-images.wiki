@@ -91,7 +91,7 @@ or deleted from the file manager as usual.
 
 ## Downloaded tones in the file lists
 
-![MOD Duo: available](https://img.shields.io/badge/MOD%20Duo-available-2ea44f) ![MOD Duo X: available](https://img.shields.io/badge/MOD%20Duo%20X-available-2ea44f) ![MOD Dwarf: available](https://img.shields.io/badge/MOD%20Dwarf-available-2ea44f) since Starless 20
+![MOD Duo: available](https://img.shields.io/badge/MOD%20Duo-available-2ea44f) ![MOD Duo X: available](https://img.shields.io/badge/MOD%20Duo%20X-available-2ea44f) ![MOD Dwarf: available](https://img.shields.io/badge/MOD%20Dwarf-available-2ea44f) ![Since Starless 20](https://img.shields.io/badge/since-Starless%2020-007ec6)
 
 The files downloaded from TONE3000 are easy to tell apart from your own:
 

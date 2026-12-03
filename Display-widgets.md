@@ -1,6 +1,6 @@
 # Display widgets
 
-![MOD Duo: available](https://img.shields.io/badge/MOD%20Duo-available-2ea44f) ![MOD Duo X: available](https://img.shields.io/badge/MOD%20Duo%20X-available-2ea44f) ![MOD Dwarf: available](https://img.shields.io/badge/MOD%20Dwarf-available-2ea44f)
+![MOD Duo: available](https://img.shields.io/badge/MOD%20Duo-available-2ea44f) ![MOD Duo X: available](https://img.shields.io/badge/MOD%20Duo%20X-available-2ea44f) ![MOD Dwarf: available](https://img.shields.io/badge/MOD%20Dwarf-available-2ea44f) ![Since Starless 19 on the Dwarf and the Duo X, Starless 20 on the Duo](https://img.shields.io/badge/since-Starless%2019%20Dwarf%2C%20Duo%20X%20%C2%B7%2020%20Duo-007ec6)
 
 The display of the device normally shows what the knobs and the footswitches are bound to. With **display
 widgets** a plugin can draw on the display too: a level meter above a knob, the state of a looper above a

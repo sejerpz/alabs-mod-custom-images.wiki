@@ -1,10 +1,9 @@
 # Footswitch browser
 
-![MOD Duo: available](https://img.shields.io/badge/MOD%20Duo-available-2ea44f) ![MOD Duo X: not available](https://img.shields.io/badge/MOD%20Duo%20X-not%20available-lightgrey) ![MOD Dwarf: not available](https://img.shields.io/badge/MOD%20Dwarf-not%20available-lightgrey)
+![MOD Duo: available](https://img.shields.io/badge/MOD%20Duo-available-2ea44f) ![MOD Duo X: not available](https://img.shields.io/badge/MOD%20Duo%20X-not%20available-lightgrey) ![MOD Dwarf: not available](https://img.shields.io/badge/MOD%20Dwarf-not%20available-lightgrey) ![Since Starless 20](https://img.shields.io/badge/since-Starless%2020-007ec6)
 
 On stage the knobs of the MOD Duo are out of reach, and the menu is slow to go through with a foot. The
-**footswitch browser** lets you change pedalboard, snapshot or bank with the two footswitches only. It is on the
-MOD Duo since Starless 20.
+**footswitch browser** lets you change pedalboard, snapshot or bank with the two footswitches only.
 
 ---
 

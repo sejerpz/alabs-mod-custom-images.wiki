@@ -1,6 +1,6 @@
 # Wi-Fi
 
-![MOD Duo: available](https://img.shields.io/badge/MOD%20Duo-available-2ea44f) ![MOD Duo X: available](https://img.shields.io/badge/MOD%20Duo%20X-available-2ea44f) ![MOD Dwarf: available](https://img.shields.io/badge/MOD%20Dwarf-available-2ea44f)
+![MOD Duo: available](https://img.shields.io/badge/MOD%20Duo-available-2ea44f) ![MOD Duo X: available](https://img.shields.io/badge/MOD%20Duo%20X-available-2ea44f) ![MOD Dwarf: available](https://img.shields.io/badge/MOD%20Dwarf-available-2ea44f) ![Since Starless 18 on the Dwarf, Starless 19 on the Duo X and the Duo](https://img.shields.io/badge/since-Starless%2018%20Dwarf%20%C2%B7%2019%20Duo%20X%2C%20Duo-007ec6)
 
 The MOD devices have no built-in Wi-Fi, but the Starless images support **USB Wi-Fi dongles** plugged
 into the USB host port of the MOD Dwarf, the MOD Duo X and the MOD Duo. With a supported dongle (see
